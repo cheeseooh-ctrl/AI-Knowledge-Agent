@@ -67,7 +67,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-11-28"
+    "reported_date": "2026-11-29"
   },
   "f57697e2b3d226f565953eb5f22ca7a2": {
     "title": "External sandboxes for coding agents",
@@ -360,9 +360,9 @@
     "reported_date": "2026-11-22"
   },
   "504821bf75f3db4e9680186a77f5ac4c": {
-    "title": "Prism-Shadow/penguin-harness (⭐️ 3,298)",
+    "title": "Prism-Shadow/penguin-harness (⭐️ 3,351)",
     "url": "https://github.com/Prism-Shadow/penguin-harness",
-    "reported_date": "2026-11-22"
+    "reported_date": "2026-11-29"
   },
   "fcca58c058ddc697a17c02cded613d14": {
     "title": "bigfish1913/pi-rust (⭐️ 295)",
@@ -512,7 +512,7 @@
   "aa9fa9a5c01cd69be9c68f952cafccd8": {
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "reported_date": "2026-11-28"
+    "reported_date": "2026-11-29"
   },
   "0851e2f8574a675d1ae4832de7967691": {
     "title": "Searching for distant planets with Astra",
@@ -662,12 +662,12 @@
   "c1e842bbf3f068d78d682c2337d93973": {
     "title": "OS-Omni: Benchmarking Generalist Computer-Using Agents on Long-Horizon Workflows Across Platforms",
     "url": "https://huggingface.co/papers/2611.34232",
-    "reported_date": "2026-11-27"
+    "reported_date": "2026-11-29"
   },
   "5ba15f675037fd61a811f50af02d8394": {
     "title": "Stable Gated DeltaNet-2: Understanding and Mitigating Recurrent State Instability",
     "url": "https://huggingface.co/papers/2611.34051",
-    "reported_date": "2026-11-27"
+    "reported_date": "2026-11-29"
   },
   "d0fadcdf99cb4484fd0c43a6b0718cd1": {
     "title": "ProxyGenBench: Benchmarking Proxy-Guided Video Generation",
@@ -687,7 +687,7 @@
   "e60163913fb52793868bacfe29dc011f": {
     "title": "datasette-charts 0.4a0",
     "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-    "reported_date": "2026-11-28"
+    "reported_date": "2026-11-29"
   },
   "62804caa8d5b241c61eb0decd4ffbdce": {
     "title": "bytedance/deer-flow (⭐️ 85,889)",
@@ -712,12 +712,12 @@
   "0a7197edb11ab4260e119a3765b0d53c": {
     "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
     "url": "https://huggingface.co/papers/2611.34813",
-    "reported_date": "2026-11-28"
+    "reported_date": "2026-11-29"
   },
   "aeb20c40c8d0fe0bcf6e81774f1fc2e4": {
     "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
     "url": "https://huggingface.co/papers/2611.31619",
-    "reported_date": "2026-11-28"
+    "reported_date": "2026-11-29"
   },
   "3d34559d2d71ebe81cf9850509e80551": {
     "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
@@ -728,5 +728,35 @@
     "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
     "url": "https://huggingface.co/papers/2611.34290",
     "reported_date": "2026-11-28"
+  },
+  "7992482cef429df6536bd4d2c79a82b9": {
+    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "reported_date": "2026-11-29"
+  },
+  "5ef111e5becd4032be901afe3dbb2e72": {
+    "title": "datasette-charts-pie 0.1a0",
+    "url": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+    "reported_date": "2026-11-29"
+  },
+  "e510aa09edba3930230850d9b6ae5718": {
+    "title": "langgenius/dify (⭐️ 162,082)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-11-29"
+  },
+  "e190b143b2096d4e061810ebfb2fe5d9": {
+    "title": "bytedance/deer-flow (⭐️ 85,926)",
+    "url": "https://github.com/bytedance/deer-flow",
+    "reported_date": "2026-11-29"
+  },
+  "e2c19c9366d5e8bb223dc1dc0ab28c87": {
+    "title": "unslothai/unsloth (⭐️ 80,457)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-11-29"
+  },
+  "e143a78158136031ec37578b2225d079": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 47,700)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-11-29"
   }
 }
