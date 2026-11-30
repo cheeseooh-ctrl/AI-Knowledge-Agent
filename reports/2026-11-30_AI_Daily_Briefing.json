@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "original_title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "sqlite-utils 4.2.2",
+      "original_title": "sqlite-utils 4.2.2",
+      "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "original_title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "original_title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evide",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "langgenius/dify (⭐️ 162,142)",
+      "url": "https://github.com/langgenius/dify",
+      "stars_or_tag": "⭐️ 243213",
+      "description": "[Python] ⭐️ 162,142 stars - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+    },
+    {
+      "name": "unslothai/unsloth (⭐️ 80,527)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 80527",
+      "description": "[Python] ⭐️ 80,527 stars - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "dataelement/bisheng (⭐️ 12,462)",
+      "url": "https://github.com/dataelement/bisheng",
+      "stars_or_tag": "⭐️ 24924",
+      "description": "[Python] ⭐️ 12,462 stars - BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration."
+    },
+    {
+      "name": "e2b-dev/E2B (⭐️ 15,071)",
+      "url": "https://github.com/e2b-dev/E2B",
+      "stars_or_tag": "⭐️ 22606",
+      "description": "[Python] ⭐️ 15,071 stars - Open-source, secure environment with real-world tools for enterprise-grade agents."
+    },
+    {
+      "name": "thesysdev/openui (⭐️ 15,601)",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_or_tag": "⭐️ 15601",
+      "description": "[TypeScript] ⭐️ 15,601 stars - The Open Standard for Generative UI"
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "original_title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+      "url": "https://huggingface.co/papers/2611.24578",
+      "takeaway": "论文摘要: Recursive self-improvement (RSI) is moving from the harness of prompts and tools around a base model toward the model itself. However, existing RSI still faces key challenges, including harness-bound gains that stay outside the base model, black-b... (HF Upvotes: 67)"
+    },
+    {
+      "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "original_title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+      "url": "https://huggingface.co/papers/2611.35081",
+      "takeaway": "论文摘要: World-action models promise to turn predictive scene representations directly into driving decisions. Deploying these models on real vehicles requires processing multi-camera context and long-horizon dynamics within the onboard computation budget.... (HF Upvotes: 80)"
+    },
+    {
+      "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "original_title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+      "url": "https://huggingface.co/papers/2611.36088",
+      "takeaway": "论文摘要: Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. ... (HF Upvotes: 52)"
+    },
+    {
+      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "original_title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+      "url": "https://huggingface.co/papers/2611.37375",
+      "takeaway": "论文摘要: A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle... (HF Upvotes: 34)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 10
+  }
+}

@@ -67,7 +67,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-11-29"
+    "reported_date": "2026-11-30"
   },
   "f57697e2b3d226f565953eb5f22ca7a2": {
     "title": "External sandboxes for coding agents",
@@ -512,7 +512,7 @@
   "aa9fa9a5c01cd69be9c68f952cafccd8": {
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "reported_date": "2026-11-29"
+    "reported_date": "2026-11-30"
   },
   "0851e2f8574a675d1ae4832de7967691": {
     "title": "Searching for distant planets with Astra",
@@ -732,7 +732,7 @@
   "7992482cef429df6536bd4d2c79a82b9": {
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "reported_date": "2026-11-29"
+    "reported_date": "2026-11-30"
   },
   "5ef111e5becd4032be901afe3dbb2e72": {
     "title": "datasette-charts-pie 0.1a0",
@@ -758,5 +758,60 @@
     "title": "AstrBotDevs/AstrBot (⭐️ 47,700)",
     "url": "https://github.com/AstrBotDevs/AstrBot",
     "reported_date": "2026-11-29"
+  },
+  "4350422031a268a8fd0f51bd9b67a999": {
+    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
+    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+    "reported_date": "2026-11-30"
+  },
+  "0a0f88a915b7d7ca5eda9f2882e7abaa": {
+    "title": "sqlite-utils 4.2.2",
+    "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
+    "reported_date": "2026-11-30"
+  },
+  "48b4f0fc4d81dc110c26b43ea08310de": {
+    "title": "langgenius/dify (⭐️ 162,142)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-11-30"
+  },
+  "349ea75a08191321ff43cbc3c4380776": {
+    "title": "unslothai/unsloth (⭐️ 80,527)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-11-30"
+  },
+  "2cb3fa145f4e79c767342b1c581550ee": {
+    "title": "dataelement/bisheng (⭐️ 12,462)",
+    "url": "https://github.com/dataelement/bisheng",
+    "reported_date": "2026-11-30"
+  },
+  "0bc73d2e9f8a1d6bea400d3385f83c89": {
+    "title": "e2b-dev/E2B (⭐️ 15,071)",
+    "url": "https://github.com/e2b-dev/E2B",
+    "reported_date": "2026-11-30"
+  },
+  "fe242166ee300c3979076100aae46f16": {
+    "title": "thesysdev/openui (⭐️ 15,601)",
+    "url": "https://github.com/thesysdev/openui",
+    "reported_date": "2026-11-30"
+  },
+  "9eac7502cf240b28021e82e06bf2de0b": {
+    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
+    "url": "https://huggingface.co/papers/2611.24578",
+    "reported_date": "2026-11-30"
+  },
+  "70ba104fd166562934e306901e74c6df": {
+    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
+    "url": "https://huggingface.co/papers/2611.35081",
+    "reported_date": "2026-11-30"
+  },
+  "cba1d55f04bb6bed9d8557c037cfaa02": {
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "url": "https://huggingface.co/papers/2611.36088",
+    "reported_date": "2026-11-30"
+  },
+  "2d7fbc48a0f1f9bf50450d4dd8665734": {
+    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
+    "url": "https://huggingface.co/papers/2611.37375",
+    "reported_date": "2026-11-30"
   }
 }
