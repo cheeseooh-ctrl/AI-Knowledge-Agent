@@ -67,7 +67,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-11-30"
+    "reported_date": "2026-12-01"
   },
   "f57697e2b3d226f565953eb5f22ca7a2": {
     "title": "External sandboxes for coding agents",
@@ -650,9 +650,9 @@
     "reported_date": "2026-11-27"
   },
   "434978f9bea06ffdf5ede3a897495410": {
-    "title": "langchain-ai/open-swe (⭐️ 11,268)",
+    "title": "langchain-ai/open-swe (⭐️ 11,279)",
     "url": "https://github.com/langchain-ai/open-swe",
-    "reported_date": "2026-11-27"
+    "reported_date": "2026-12-01"
   },
   "0ac23475e950e6415714f3cd243a7c60": {
     "title": "google/adk-java (⭐️ 1,782)",
@@ -813,5 +813,65 @@
     "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
     "url": "https://huggingface.co/papers/2611.37375",
     "reported_date": "2026-11-30"
+  },
+  "ef70354a2d90c8c707e3108b9ffcd659": {
+    "title": "Quoting Josh Dunsterville",
+    "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
+    "reported_date": "2026-12-01"
+  },
+  "31b4e14e1da21d35179c7d92c6584775": {
+    "title": "Week Progress",
+    "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
+    "reported_date": "2026-12-01"
+  },
+  "3b24e4a7cb0ca94ff7461438daee27c8": {
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "reported_date": "2026-12-01"
+  },
+  "75e07b60b2ee1790c04bbd68d01161c1": {
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "reported_date": "2026-12-01"
+  },
+  "4280ef08b873b014e3b72d673f9e2d5f": {
+    "title": "langgenius/dify (⭐️ 162,231)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-01"
+  },
+  "a2f92e7eeec38af4685cd7e5156a26d8": {
+    "title": "bytedance/deer-flow (⭐️ 86,038)",
+    "url": "https://github.com/bytedance/deer-flow",
+    "reported_date": "2026-12-01"
+  },
+  "d7435264d25c94f0db8d5ead273c23dc": {
+    "title": "unslothai/unsloth (⭐️ 80,591)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-01"
+  },
+  "813d899dfda0b0a6d027269a09ed5c1f": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 47,820)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-12-01"
+  },
+  "16fc65a016b74a6e034e1a20d41e311c": {
+    "title": "When Does Temporal Grounding Help Video Reasoning?",
+    "url": "https://huggingface.co/papers/2611.37452",
+    "reported_date": "2026-12-01"
+  },
+  "a9da7d942305bd1a6a657691e0afaf0e": {
+    "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+    "url": "https://huggingface.co/papers/2611.40972",
+    "reported_date": "2026-12-01"
+  },
+  "fdc92f586b318fff320dccc76b0a2f04": {
+    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+    "url": "https://huggingface.co/papers/2611.41909",
+    "reported_date": "2026-12-01"
+  },
+  "9938794aab00ed60de5c794ad484165e": {
+    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
+    "url": "https://huggingface.co/papers/2611.41879",
+    "reported_date": "2026-12-01"
   }
 }
