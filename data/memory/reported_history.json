@@ -1,73 +1,13 @@
 {
-  "225d4e6007035d74a6ee8266b1297db9": {
-    "title": "Quoting Go Proverbs",
-    "url": "https://simonwillison.net/2026/Nov/17/go-proverbs/",
-    "reported_date": "2026-11-17"
-  },
-  "209e3314fce728cc0c7c1f5927d32851": {
-    "title": "llm 0.37.3",
-    "url": "https://simonwillison.net/2026/Nov/16/llm/",
-    "reported_date": "2026-11-17"
-  },
-  "de958ef5defda8c7136547fb9cf4f4a3": {
-    "title": "datasette-maplibre 0.1a0",
-    "url": "https://simonwillison.net/2026/Nov/15/datasette-maplibre/",
-    "reported_date": "2026-11-17"
-  },
-  "f18ec2e7b3ea695adffb4b580e00edad": {
-    "title": "Strengthening NATO and allied cyber defenses with AI",
-    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
-    "reported_date": "2026-11-17"
-  },
-  "42f4d7d36d04f3cc293b5be62a2492ee": {
-    "title": "langgenius/dify (⭐️ 161,329)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-17"
-  },
-  "e0f75366a9a4efe12d29b8805eb89c1e": {
-    "title": "bytedance/deer-flow (⭐️ 85,426)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-11-17"
-  },
-  "d2cfb143d7592a803e47428a236e8fbf": {
-    "title": "headroomlabs-ai/headroom (⭐️ 79,868)",
-    "url": "https://github.com/headroomlabs-ai/headroom",
-    "reported_date": "2026-11-17"
-  },
-  "4c1edba4e450ed9ba54498ed06490844": {
-    "title": "unslothai/unsloth (⭐️ 79,650)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-17"
-  },
   "cccc26c3816a815a83ab4ecd5296dcff": {
     "title": "CopilotKit/CopilotKit (⭐️ 38,782)",
     "url": "https://github.com/CopilotKit/CopilotKit",
     "reported_date": "2026-11-18"
   },
-  "688c3113063926927c0c558391d5cdab": {
-    "title": "Gamer: A Generalist Vision-Language-Action Foundation Model for Long-Horizon Real-Time Game Agent",
-    "url": "https://huggingface.co/papers/2611.18397",
-    "reported_date": "2026-11-17"
-  },
-  "f1e0219a60e9cc25a9ee18b7dffb6867": {
-    "title": "VibePrevisBench: Evaluating Agentic Coding for 4D Scene Generation in Blender",
-    "url": "https://huggingface.co/papers/2611.15789",
-    "reported_date": "2026-11-17"
-  },
-  "104bf9882bc960ad30e519809214da9d": {
-    "title": "MIRIX-2.0: Multi-Agent Memory System",
-    "url": "https://huggingface.co/papers/2611.12068",
-    "reported_date": "2026-11-17"
-  },
-  "9d7d817cc00058ca5843c579e4b652b4": {
-    "title": "K2-Horizon: A Frontier Fleet of Open Source Language Models",
-    "url": "https://huggingface.co/papers/2611.21003",
-    "reported_date": "2026-11-17"
-  },
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-01"
+    "reported_date": "2026-12-02"
   },
   "f57697e2b3d226f565953eb5f22ca7a2": {
     "title": "External sandboxes for coding agents",
@@ -652,7 +592,7 @@
   "434978f9bea06ffdf5ede3a897495410": {
     "title": "langchain-ai/open-swe (⭐️ 11,279)",
     "url": "https://github.com/langchain-ai/open-swe",
-    "reported_date": "2026-12-01"
+    "reported_date": "2026-12-02"
   },
   "0ac23475e950e6415714f3cd243a7c60": {
     "title": "google/adk-java (⭐️ 1,782)",
@@ -873,5 +813,65 @@
     "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
     "url": "https://huggingface.co/papers/2611.41879",
     "reported_date": "2026-12-01"
+  },
+  "e4597b71b10af155aed78ced1867a147": {
+    "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
+    "url": "https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/",
+    "reported_date": "2026-12-02"
+  },
+  "ebe5cdc064c1deccfb01efa4b5517d49": {
+    "title": "datasette 1.0a46",
+    "url": "https://simonwillison.net/2026/Dec/1/datasette-2/",
+    "reported_date": "2026-12-02"
+  },
+  "478dc66245bf435666f7f304c9e6a486": {
+    "title": "ty 1.0",
+    "url": "https://simonwillison.net/2026/Dec/1/ty/",
+    "reported_date": "2026-12-02"
+  },
+  "c20b90950db9997129a2004a08350e35": {
+    "title": "The demand for frontier intelligence",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "reported_date": "2026-12-02"
+  },
+  "b4746bac7069016384f5725b19f6846b": {
+    "title": "langgenius/dify (⭐️ 162,304)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-02"
+  },
+  "29702347453a685b671eaa57214551a6": {
+    "title": "unslothai/unsloth (⭐️ 80,651)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-02"
+  },
+  "6acc7538892221e337ac42e3821f3cec": {
+    "title": "e2b-dev/E2B (⭐️ 15,105)",
+    "url": "https://github.com/e2b-dev/E2B",
+    "reported_date": "2026-12-02"
+  },
+  "a7c5184ba75d2177d36e06d80e06541c": {
+    "title": "0xPlaygrounds/rig (⭐️ 9,362)",
+    "url": "https://github.com/0xPlaygrounds/rig",
+    "reported_date": "2026-12-02"
+  },
+  "352a064d91f5b6ef87ca0e594a606115": {
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://huggingface.co/papers/2612.02442",
+    "reported_date": "2026-12-02"
+  },
+  "45039c5a4c9bef286e577ed5821aa355": {
+    "title": "Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+    "url": "https://huggingface.co/papers/2612.02356",
+    "reported_date": "2026-12-02"
+  },
+  "0982e219368a4c07c8eba3e8167ed961": {
+    "title": "EvalOpt: Evolving Evaluators for Open-Ended Tasks with Human Feedback",
+    "url": "https://huggingface.co/papers/2612.02431",
+    "reported_date": "2026-12-02"
+  },
+  "600f20f11ebf2693ddaa022ac29ca630": {
+    "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
+    "url": "https://huggingface.co/papers/2611.39488",
+    "reported_date": "2026-12-02"
   }
 }
