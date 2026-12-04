@@ -1,138 +1,13 @@
 {
-  "cccc26c3816a815a83ab4ecd5296dcff": {
-    "title": "CopilotKit/CopilotKit (⭐️ 38,782)",
-    "url": "https://github.com/CopilotKit/CopilotKit",
-    "reported_date": "2026-11-18"
-  },
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-02"
-  },
-  "f57697e2b3d226f565953eb5f22ca7a2": {
-    "title": "External sandboxes for coding agents",
-    "url": "https://simonwillison.net/2026/Nov/17/external-sandboxes-for-coding-agents/",
-    "reported_date": "2026-11-18"
-  },
-  "f3fd7c7dbea4182c5d878d500b654f14": {
-    "title": "GPT‑6.2 Astra and GPT‑6.2 Sol",
-    "url": "https://simonwillison.net/2026/Nov/17/gpt62-astra-and-sol/",
-    "reported_date": "2026-11-18"
-  },
-  "dc5d8c4522cbfeafb7cb5accc41029fe": {
-    "title": "Running the full server-side Datasette Python app in the browser with service workers and Pyodide",
-    "url": "https://simonwillison.net/2026/Nov/17/datasette-lite/",
-    "reported_date": "2026-11-18"
-  },
-  "cb8bddaee72a7e856f6c6c3d0e12c409": {
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-    "reported_date": "2026-11-18"
-  },
-  "c01000d72bc3b001c2caed518febdccc": {
-    "title": "langgenius/dify (⭐️ 161,396)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-18"
-  },
-  "4eed6681054b9ed326d3037a578fba43": {
-    "title": "unslothai/unsloth (⭐️ 79,718)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-18"
-  },
-  "49ddd2a03b6a91d190a0454af3e9f6a3": {
-    "title": "dataelement/bisheng (⭐️ 12,357)",
-    "url": "https://github.com/dataelement/bisheng",
-    "reported_date": "2026-11-18"
+    "reported_date": "2026-12-04"
   },
   "b8df0403ae46447ca30ee1becac56514": {
     "title": "ModelEngine-Group/nexent (⭐️ 6,286)",
     "url": "https://github.com/ModelEngine-Group/nexent",
     "reported_date": "2026-11-28"
-  },
-  "3675292c9c3a28b6184e85c810102af2": {
-    "title": "TeleChat to Xing4: Advancing Frontier Agentic Models on Domestic Chips and Frameworks",
-    "url": "https://huggingface.co/papers/2611.22115",
-    "reported_date": "2026-11-18"
-  },
-  "c0e89c898ff3cdef065b24cd6680f96c": {
-    "title": "AscendGYM: A Cost-Aware Kernel Optimization Benchmark for Real-World Workloads on Ascend NPUs",
-    "url": "https://huggingface.co/papers/2611.17621",
-    "reported_date": "2026-11-18"
-  },
-  "878b1ffd45738da4d4565a083b5dc7f0": {
-    "title": "InclusionMed: Benchmarking AI for Inclusive Healthcare",
-    "url": "https://huggingface.co/papers/2611.21218",
-    "reported_date": "2026-11-18"
-  },
-  "cc071b27b18eba4d36d817698a352600": {
-    "title": "Sage S2.1 Flash Technical Report",
-    "url": "https://huggingface.co/papers/2611.21072",
-    "reported_date": "2026-11-18"
-  },
-  "702bd32cce74998ebfeca6dffe0495bc": {
-    "title": "llm-gemini 0.38",
-    "url": "https://simonwillison.net/2026/Nov/18/llm-gemini/",
-    "reported_date": "2026-11-19"
-  },
-  "5603b5802e7c8e5d28725ad95c602c16": {
-    "title": "datasette-arrows 0.1a0",
-    "url": "https://simonwillison.net/2026/Nov/18/datasette-arrows/",
-    "reported_date": "2026-11-19"
-  },
-  "e46d1c65c550515269a357d302097a45": {
-    "title": "Quoting Daniel Stenberg",
-    "url": "https://simonwillison.net/2026/Nov/18/daniel-stenberg/",
-    "reported_date": "2026-11-19"
-  },
-  "191d1dd216913aa0f9157c32821dc9ff": {
-    "title": "Research acceleration: The jagged frontier",
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier",
-    "reported_date": "2026-11-19"
-  },
-  "d800313161c12f6006565036f7ea7ac7": {
-    "title": "langgenius/dify (⭐️ 161,472)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-19"
-  },
-  "a45f4005162e17dc8e3b761f2dbcfeb9": {
-    "title": "headroomlabs-ai/headroom (⭐️ 80,126)",
-    "url": "https://github.com/headroomlabs-ai/headroom",
-    "reported_date": "2026-11-19"
-  },
-  "19be893cf13e135e9fe14d0ad35c88f4": {
-    "title": "unslothai/unsloth (⭐️ 79,762)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-19"
-  },
-  "6633ae6a43881b89c24795446b14ff4e": {
-    "title": "Tencent/WeKnora (⭐️ 37,778)",
-    "url": "https://github.com/Tencent/WeKnora",
-    "reported_date": "2026-11-19"
-  },
-  "ebc1607cb5ab8606c824500a6b30e3ab": {
-    "title": "AstrBotDevs/AstrBot (⭐️ 47,178)",
-    "url": "https://github.com/AstrBotDevs/AstrBot",
-    "reported_date": "2026-11-19"
-  },
-  "713baa1974ae5e8bda12c872f9e1565c": {
-    "title": "Beyond Answering: Learning to Speak First and Act in Streaming Video",
-    "url": "https://huggingface.co/papers/2611.17048",
-    "reported_date": "2026-11-19"
-  },
-  "8da315518e3c70e411b04645c20b30ac": {
-    "title": "Jeveration: System One Models Now Generate",
-    "url": "https://huggingface.co/papers/2611.24738",
-    "reported_date": "2026-11-19"
-  },
-  "bf3429e5019099a29e1c2cc9c33bbade": {
-    "title": "PROLA: Principal-Orthogonal Low-rank Adaptation for Predictive Spatiotemporal Weather Downscaling",
-    "url": "https://huggingface.co/papers/2611.11318",
-    "reported_date": "2026-11-19"
-  },
-  "e70c9e4bc3a94d588fd01165c8d2fe50": {
-    "title": "Game2Player: Scaling Gameplay Experience for Visual Agents through Environment-Player Co-Development",
-    "url": "https://huggingface.co/papers/2611.24154",
-    "reported_date": "2026-11-19"
   },
   "4f4a443f15cfd752202761ee4de30c62": {
     "title": "Token fraud is here and it’s BAD (YouTube)",
@@ -873,5 +748,70 @@
     "title": "DOMINO: A Cause-and-Effect-Aware Graph-based Agent and Real-World Benchmark for Physically Plausible Multi-Turn Image Editing",
     "url": "https://huggingface.co/papers/2611.39488",
     "reported_date": "2026-12-02"
+  },
+  "0518046467360463fb1b0ef6db7ddffc": {
+    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
+    "reported_date": "2026-12-04"
+  },
+  "c26518ac83d4887e2262c7d895a3ce1e": {
+    "title": "datasette-graphql 3.1a0",
+    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
+    "reported_date": "2026-12-04"
+  },
+  "9eec4e028cbdda4926f57148003f2d52": {
+    "title": "Quoting Matthew Prince",
+    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+    "reported_date": "2026-12-04"
+  },
+  "812596ecb118dde89989cf3ed6154c7b": {
+    "title": "How we measure alignment",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "reported_date": "2026-12-04"
+  },
+  "b76de2de738c48cb5bfc8c932d66b742": {
+    "title": "bytedance/deer-flow (⭐️ 86,107)",
+    "url": "https://github.com/bytedance/deer-flow",
+    "reported_date": "2026-12-04"
+  },
+  "7c73448a374028966b6bc89512e8d69a": {
+    "title": "unslothai/unsloth (⭐️ 80,712)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-04"
+  },
+  "8c0cde96c2b20eaadd590d8693c27b34": {
+    "title": "CopilotKit/CopilotKit (⭐️ 39,126)",
+    "url": "https://github.com/CopilotKit/CopilotKit",
+    "reported_date": "2026-12-04"
+  },
+  "6389ae6b56092ae532a8e57facad1ee5": {
+    "title": "google/adk-python (⭐️ 22,516)",
+    "url": "https://github.com/google/adk-python",
+    "reported_date": "2026-12-04"
+  },
+  "8995a4ac442504ddae317a3bedf14371": {
+    "title": "googleapis/mcp-toolbox (⭐️ 17,055)",
+    "url": "https://github.com/googleapis/mcp-toolbox",
+    "reported_date": "2026-12-04"
+  },
+  "72fb0a3d4d150685b752b85762d9e46a": {
+    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
+    "url": "https://huggingface.co/papers/2612.04362",
+    "reported_date": "2026-12-04"
+  },
+  "3121c06ef119f0b94a5b7970120c0a6d": {
+    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
+    "url": "https://huggingface.co/papers/2612.01618",
+    "reported_date": "2026-12-04"
+  },
+  "4371472a0459b944c89cc9f97b159785": {
+    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+    "url": "https://huggingface.co/papers/2612.03900",
+    "reported_date": "2026-12-04"
+  },
+  "b8c21d06ae46f230699f5a8f4aea6edf": {
+    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
+    "url": "https://huggingface.co/papers/2612.04349",
+    "reported_date": "2026-12-04"
   }
 }
