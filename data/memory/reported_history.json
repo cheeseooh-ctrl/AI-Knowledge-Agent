@@ -2,77 +2,17 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-04"
+    "reported_date": "2026-12-05"
   },
   "b8df0403ae46447ca30ee1becac56514": {
     "title": "ModelEngine-Group/nexent (⭐️ 6,286)",
     "url": "https://github.com/ModelEngine-Group/nexent",
     "reported_date": "2026-11-28"
   },
-  "4f4a443f15cfd752202761ee4de30c62": {
-    "title": "Token fraud is here and it’s BAD (YouTube)",
-    "url": "https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/",
-    "reported_date": "2026-11-20"
-  },
-  "c58d8aa2ee6b3e04e1494ff3e5032c44": {
-    "title": "PostgreSQL 19 Released",
-    "url": "https://simonwillison.net/2026/Nov/19/postgresql-19/",
-    "reported_date": "2026-11-20"
-  },
-  "8fbb8336c5e2a359a95a655fe19b50b4": {
-    "title": "Introducing Tool Retrieval in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/",
-    "reported_date": "2026-11-20"
-  },
-  "a766f19d7c9d50f861397f185f3a1f43": {
-    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
-    "reported_date": "2026-11-20"
-  },
-  "78e9c3ecc64d4b564b1431549182aa06": {
-    "title": "langgenius/dify (⭐️ 161,548)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-20"
-  },
-  "36b89014f197b2c36de2cc6a99b287b3": {
-    "title": "unslothai/unsloth (⭐️ 79,814)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-20"
-  },
-  "cd706fab73d808c00e5c036678028cba": {
-    "title": "Tencent/WeKnora (⭐️ 37,852)",
-    "url": "https://github.com/Tencent/WeKnora",
-    "reported_date": "2026-11-20"
-  },
-  "63bb31d9c3052425cd4eb9a31fea0262": {
-    "title": "dataelement/bisheng (⭐️ 12,382)",
-    "url": "https://github.com/dataelement/bisheng",
-    "reported_date": "2026-11-20"
-  },
-  "e8b384bd2941384bf832e35c2ca6180d": {
-    "title": "CurvineIO/curvine (⭐️ 1,086)",
-    "url": "https://github.com/CurvineIO/curvine",
-    "reported_date": "2026-11-20"
-  },
   "be5c898e4acd980c2f8e3dc05604a937": {
     "title": "WeVisForensics: Self-Evolving Agent for Omni AI-Generated Video Detection",
     "url": "https://huggingface.co/papers/2611.21373",
     "reported_date": "2026-11-22"
-  },
-  "08cf573eedfbbe0fa47efe05ab6d32b7": {
-    "title": "Mind2Act World: A Diagnostic Benchmark for Embodied Mind, Physical Action, and Mind-Action Composition in Robotic Manipulation",
-    "url": "https://huggingface.co/papers/2611.26444",
-    "reported_date": "2026-11-20"
-  },
-  "e37d7432a2834416ef0a6917ed2b3340": {
-    "title": "CurvDelta: Low-Curvature Delta Modeling For Surgical Learning and Unlearning",
-    "url": "https://huggingface.co/papers/2611.24654",
-    "reported_date": "2026-11-20"
-  },
-  "1dbe00f6f997ddde6c672735c7163978": {
-    "title": "HINT-WAM: Hindsight-Informed Training for World Action Models",
-    "url": "https://huggingface.co/papers/2611.24789",
-    "reported_date": "2026-11-20"
   },
   "a54bac7b88c1e38f4591b4de1cbffac6": {
     "title": "Quoting Ravi Vakil",
@@ -813,5 +753,70 @@
     "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
     "url": "https://huggingface.co/papers/2612.04349",
     "reported_date": "2026-12-04"
+  },
+  "e82185884dbe2f2d43d8ccfb51e53bbf": {
+    "title": "Quoting Lawrence Lessig",
+    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+    "reported_date": "2026-12-05"
+  },
+  "d1cbcce3339fe15df9de2a906d5d38c9": {
+    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
+    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
+    "reported_date": "2026-12-05"
+  },
+  "b6749a46eb2f0661dadef1e95a23e81c": {
+    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+    "reported_date": "2026-12-05"
+  },
+  "fc945b33f17ebed9ac3aeb967d9e1035": {
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "reported_date": "2026-12-05"
+  },
+  "e408ae956b01cb0ddcfbff49b6c7009f": {
+    "title": "unslothai/unsloth (⭐️ 80,927)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-05"
+  },
+  "212712b5304b0b376543dc8c5314a4b8": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 47,964)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-12-05"
+  },
+  "de8637bb608e862194f44be4e9721127": {
+    "title": "0xPlaygrounds/rig (⭐️ 9,388)",
+    "url": "https://github.com/0xPlaygrounds/rig",
+    "reported_date": "2026-12-05"
+  },
+  "8d5d725bad37998de93c7df97a5db4d5": {
+    "title": "BitterSecurity/Decepticon (⭐️ 7,343)",
+    "url": "https://github.com/BitterSecurity/Decepticon",
+    "reported_date": "2026-12-05"
+  },
+  "e9242e6580f981370d2082acd54be668": {
+    "title": "azorng/goose.nvim (⭐️ 317)",
+    "url": "https://github.com/azorng/goose.nvim",
+    "reported_date": "2026-12-05"
+  },
+  "deee191c846fb7c2a002daf5c823422e": {
+    "title": "Agentic Geometric Perception",
+    "url": "https://huggingface.co/papers/2612.06322",
+    "reported_date": "2026-12-05"
+  },
+  "f070515e8c325853546a5c227259b0aa": {
+    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
+    "url": "https://huggingface.co/papers/2612.05163",
+    "reported_date": "2026-12-05"
+  },
+  "1211fe90e0c1f32c6ab6f7cf523b16b5": {
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "url": "https://huggingface.co/papers/2612.05524",
+    "reported_date": "2026-12-05"
+  },
+  "67b359b450b060aa0a014f13aca277d5": {
+    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
+    "url": "https://huggingface.co/papers/2612.06137",
+    "reported_date": "2026-12-05"
   }
 }
