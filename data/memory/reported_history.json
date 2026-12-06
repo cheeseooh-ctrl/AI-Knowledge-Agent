@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-05"
+    "reported_date": "2026-12-06"
   },
   "b8df0403ae46447ca30ee1becac56514": {
     "title": "ModelEngine-Group/nexent (⭐️ 6,286)",
@@ -18,66 +18,6 @@
     "title": "Quoting Ravi Vakil",
     "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
     "reported_date": "2026-11-23"
-  },
-  "31789f50cd3c50afebc7af9e31b02e24": {
-    "title": "Quoting Levent Alpöge",
-    "url": "https://simonwillison.net/2026/Nov/20/levent-alpoge/",
-    "reported_date": "2026-11-21"
-  },
-  "be192a5adb68742232156503b8b56655": {
-    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-    "url": "https://openai.com/business/customer-stories/hebbia",
-    "reported_date": "2026-11-21"
-  },
-  "f8f3cd6662aa34726c3a24a0456bbe25": {
-    "title": "Combatting adversarial distillation",
-    "url": "https://openai.com/index/combatting-adversarial-distillation",
-    "reported_date": "2026-11-21"
-  },
-  "d086b0e4792b6af6b755b37a83ca2b7b": {
-    "title": "langgenius/dify (⭐️ 161,598)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-21"
-  },
-  "374988ceb3b015a366c3698a524129b8": {
-    "title": "bytedance/deer-flow (⭐️ 85,564)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-11-21"
-  },
-  "6f2e5ee3e2dd6ded75cabad69f0824f6": {
-    "title": "unslothai/unsloth (⭐️ 79,870)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-21"
-  },
-  "4ef64edcdacd48789ddba89223376479": {
-    "title": "agentscope-ai/agentscope-java (⭐️ 6,439)",
-    "url": "https://github.com/agentscope-ai/agentscope-java",
-    "reported_date": "2026-11-21"
-  },
-  "d77b4ea95c75204292c31ccbf0378005": {
-    "title": "UfoMiao/zcf (⭐️ 6,068)",
-    "url": "https://github.com/UfoMiao/zcf",
-    "reported_date": "2026-11-21"
-  },
-  "9b233cd27098be8f7a766319fe3f72ae": {
-    "title": "WeMM-Video: Pushing the Frontiers of Open-Source Omni-Modal Video Understanding",
-    "url": "https://huggingface.co/papers/2611.26409",
-    "reported_date": "2026-11-21"
-  },
-  "6f167a06ead1a2199fbc57305c0f9925": {
-    "title": "Probing the \"Conscious\" Mind: Selective Access and Global Workspace in Vision-Language Models",
-    "url": "https://huggingface.co/papers/2611.26590",
-    "reported_date": "2026-11-21"
-  },
-  "b42867f3bcb28f19621a3dcf7e1f57cb": {
-    "title": "Coda-DaVinci: Reimagining Video Generation with Code2Video",
-    "url": "https://huggingface.co/papers/2611.26595",
-    "reported_date": "2026-11-21"
-  },
-  "0cef0b7cb5f0f3f49c1a9c90836308f5": {
-    "title": "Posterior Matching Distillation",
-    "url": "https://huggingface.co/papers/2611.26629",
-    "reported_date": "2026-11-21"
   },
   "da7c0881a96915a685df4466ddfd1fc8": {
     "title": "Muru",
@@ -818,5 +758,70 @@
     "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
     "url": "https://huggingface.co/papers/2612.06137",
     "reported_date": "2026-12-05"
+  },
+  "7b40da363a6272f587d26d7d3c7765bb": {
+    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+    "reported_date": "2026-12-06"
+  },
+  "83ce940d160ec41ce7d1116e46a196ab": {
+    "title": "datasette-llm 0.2a0",
+    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+    "reported_date": "2026-12-06"
+  },
+  "132da853da723aaa4a6a3ea60261bc03": {
+    "title": "Quoting Joint statement from OpenAI and Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
+    "reported_date": "2026-12-06"
+  },
+  "ce486afe7b04d8271d8d8710a08c744f": {
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "reported_date": "2026-12-06"
+  },
+  "576b49f916e9bad878d2f1efc232c51e": {
+    "title": "langgenius/dify (⭐️ 162,494)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-06"
+  },
+  "a45f4005162e17dc8e3b761f2dbcfeb9": {
+    "title": "headroomlabs-ai/headroom (⭐️ 81,586)",
+    "url": "https://github.com/headroomlabs-ai/headroom",
+    "reported_date": "2026-12-06"
+  },
+  "f4a6084f969b3051d5e76bafb7125dba": {
+    "title": "unslothai/unsloth (⭐️ 81,350)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-06"
+  },
+  "058d0490faa0eedeb06709a57be95609": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 48,007)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-12-06"
+  },
+  "4ef64edcdacd48789ddba89223376479": {
+    "title": "agentscope-ai/agentscope-java (⭐️ 6,585)",
+    "url": "https://github.com/agentscope-ai/agentscope-java",
+    "reported_date": "2026-12-06"
+  },
+  "56c29c5701592eb5fe22a49b6e3d945f": {
+    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+    "url": "https://huggingface.co/papers/2612.06310",
+    "reported_date": "2026-12-06"
+  },
+  "ccdb879bbbc35d8bc42e31915f9fd7ea": {
+    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
+    "url": "https://huggingface.co/papers/2611.40817",
+    "reported_date": "2026-12-06"
+  },
+  "09fdb61195a5d71f73c7b00355966870": {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "url": "https://huggingface.co/papers/2612.05986",
+    "reported_date": "2026-12-06"
+  },
+  "16fb2e1f21f38a53948951326b5fe13a": {
+    "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
+    "url": "https://huggingface.co/papers/2612.05233",
+    "reported_date": "2026-12-06"
   }
 }
