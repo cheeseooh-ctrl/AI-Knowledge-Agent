@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "LLM UI Smells & How to Avoid Them",
+      "original_title": "LLM UI Smells & How to Avoid Them",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "original_title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "original_title": "Introducing mid-conversation instructions in the Gemini API",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "source": "Google AI Blog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "Update system instructions and tools mid-conversation while preserving your prompt cache.",
+        "来自权威发布渠道：Google AI Blog"
+      ]
+    },
+    {
+      "title": "The latest AI news we announced in November 2026",
+      "original_title": "The latest AI news we announced in November 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+      "source": "Google AI Blog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "Here are Google’s latest AI updates from November 2026",
+        "来自权威发布渠道：Google AI Blog"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "langgenius/dify (⭐️ 162,557)",
+      "url": "https://github.com/langgenius/dify",
+      "stars_or_tag": "⭐️ 243835",
+      "description": "[Python] ⭐️ 162,557 stars - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+    },
+    {
+      "name": "bytedance/deer-flow (⭐️ 86,207)",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars_or_tag": "⭐️ 172414",
+      "description": "[Python] ⭐️ 86,207 stars - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+    },
+    {
+      "name": "unslothai/unsloth (⭐️ 81,830)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 81830",
+      "description": "[Python] ⭐️ 81,830 stars - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "langchain-ai/open-swe (⭐️ 11,289)",
+      "url": "https://github.com/langchain-ai/open-swe",
+      "stars_or_tag": "⭐️ 3385",
+      "description": "[Python] ⭐️ 11,289 stars - An Open-Source Asynchronous Coding Agent"
+    },
+    {
+      "name": "google/adk-js (⭐️ 1,517)",
+      "url": "https://github.com/google/adk-js",
+      "stars_or_tag": "⭐️ 2275",
+      "description": "[TypeScript] ⭐️ 1,517 stars - An open-source, code-first Typescript toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control."
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "original_title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
+      "url": "https://huggingface.co/papers/2612.04464",
+      "takeaway": "论文摘要: Can an agent carry out a full day of organizational work correctly without supervision? Such work requires an agent to infer obligations, reprioritize ongoing work as conditions change, and coordinate with colleagues under time constraints. Existi... (HF Upvotes: 48)"
+    },
+    {
+      "title": "CodeV: Taming Video Generation via Agentic Coding",
+      "original_title": "CodeV: Taming Video Generation via Agentic Coding",
+      "url": "https://huggingface.co/papers/2612.07890",
+      "takeaway": "论文摘要: Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving f... (HF Upvotes: 31)"
+    },
+    {
+      "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "original_title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
+      "url": "https://huggingface.co/papers/2612.07395",
+      "takeaway": "论文摘要: Sparse attention bounds the number of tokens each query attends to, yet reducing theoretical FLOPs does not automatically translate into end-to-end speedups. On modern GPUs, realized efficiency is governed by matrix-units arithmetic intensity, spe... (HF Upvotes: 32)"
+    },
+    {
+      "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "original_title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
+      "url": "https://huggingface.co/papers/2612.04936",
+      "takeaway": "论文摘要: Autonomous research is attracting growing interest, with promising progress toward accelerating scientific discovery and AI research and development. However, current systems can stagnate in local exploration and produce hallucinated or insufficie... (HF Upvotes: 25)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 6
+  }
+}
