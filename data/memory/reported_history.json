@@ -2,77 +2,17 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-07"
+    "reported_date": "2026-12-08"
   },
   "b8df0403ae46447ca30ee1becac56514": {
     "title": "ModelEngine-Group/nexent (⭐️ 6,286)",
     "url": "https://github.com/ModelEngine-Group/nexent",
     "reported_date": "2026-11-28"
   },
-  "a54bac7b88c1e38f4591b4de1cbffac6": {
-    "title": "Quoting Ravi Vakil",
-    "url": "https://simonwillison.net/2026/Nov/20/ravi-vakil/",
-    "reported_date": "2026-11-23"
-  },
-  "da7c0881a96915a685df4466ddfd1fc8": {
-    "title": "Muru",
-    "url": "https://simonwillison.net/2026/Nov/21/muru/",
-    "reported_date": "2026-11-23"
-  },
   "504821bf75f3db4e9680186a77f5ac4c": {
     "title": "Prism-Shadow/penguin-harness (⭐️ 3,351)",
     "url": "https://github.com/Prism-Shadow/penguin-harness",
     "reported_date": "2026-11-29"
-  },
-  "f284fb72a4132e13d2a43ae89f28f90c": {
-    "title": "Select Styling Specimens",
-    "url": "https://simonwillison.net/2026/Nov/22/select-styling/",
-    "reported_date": "2026-11-23"
-  },
-  "0d6069d0912130a905270f3215b0bfaf": {
-    "title": "Perplexity and Intelligence",
-    "url": "https://openai.com/index/perplexity-and-intelligence",
-    "reported_date": "2026-11-23"
-  },
-  "6fcc2ec92ddc73eb1572126d4fe11bfe": {
-    "title": "langgenius/dify (⭐️ 161,714)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-23"
-  },
-  "9af24870d4e6a8fb1a85bd2032082f91": {
-    "title": "unslothai/unsloth (⭐️ 80,014)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-23"
-  },
-  "bd9fece0991c6a47f67174151381ffa0": {
-    "title": "thesysdev/openui (⭐️ 15,446)",
-    "url": "https://github.com/thesysdev/openui",
-    "reported_date": "2026-11-23"
-  },
-  "a56c1406e30aae052611fe6917e2076f": {
-    "title": "abacusai/abacusai-bot (⭐️ 614)",
-    "url": "https://github.com/abacusai/abacusai-bot",
-    "reported_date": "2026-11-23"
-  },
-  "8467041c532739d2ac4ee03ad1dca416": {
-    "title": "cmHC: Balancing Stream Mixing in Hyper-Connections via Geometric Contraction",
-    "url": "https://huggingface.co/papers/2611.27193",
-    "reported_date": "2026-11-23"
-  },
-  "7642d0825cb7bcf9803693b05724d992": {
-    "title": "Non-penetrating World Models",
-    "url": "https://huggingface.co/papers/2611.27963",
-    "reported_date": "2026-11-23"
-  },
-  "62aa5642cf60ab2b23a87741f22e2346": {
-    "title": "Clover-35B-A3B-Preview Technical Report",
-    "url": "https://huggingface.co/papers/2611.24636",
-    "reported_date": "2026-11-23"
-  },
-  "6fe0708aea0b3e0a100a9e8d31c157a7": {
-    "title": "HiUni: Harmonizing Understanding and Generation in Shared Visual Space",
-    "url": "https://huggingface.co/papers/2611.26107",
-    "reported_date": "2026-11-23"
   },
   "89a6810517d9801524699f2fa5928534": {
     "title": "datasette-agent 0.7a1",
@@ -605,9 +545,9 @@
     "reported_date": "2026-12-04"
   },
   "8c0cde96c2b20eaadd590d8693c27b34": {
-    "title": "CopilotKit/CopilotKit (⭐️ 39,126)",
+    "title": "CopilotKit/CopilotKit (⭐️ 39,189)",
     "url": "https://github.com/CopilotKit/CopilotKit",
-    "reported_date": "2026-12-04"
+    "reported_date": "2026-12-08"
   },
   "6389ae6b56092ae532a8e57facad1ee5": {
     "title": "google/adk-python (⭐️ 22,516)",
@@ -828,5 +768,65 @@
     "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
     "url": "https://huggingface.co/papers/2612.04936",
     "reported_date": "2026-12-07"
+  },
+  "1bc3fa49a908926a88b8cd9f15fc6ebd": {
+    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+    "url": "https://simonwillison.net/2026/Dec/7/llm/",
+    "reported_date": "2026-12-08"
+  },
+  "be4309cf7400507629079d178535bafa": {
+    "title": "A web app for running live transcription through Cohere Transcribe 2",
+    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+    "reported_date": "2026-12-08"
+  },
+  "932df0625702a6d697868f8228830e67": {
+    "title": "datasette-llm 0.3a0",
+    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+    "reported_date": "2026-12-08"
+  },
+  "5026ed96d735115e28aa1cb2b2d2b759": {
+    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+    "reported_date": "2026-12-08"
+  },
+  "601a7865b0f824103343c59a56572e54": {
+    "title": "langgenius/dify (⭐️ 162,632)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-08"
+  },
+  "e343230732f608b44a53ad615fce1e87": {
+    "title": "unslothai/unsloth (⭐️ 82,340)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-08"
+  },
+  "88f08d43a9d6473982433fbca8671560": {
+    "title": "thesysdev/openui (⭐️ 21,135)",
+    "url": "https://github.com/thesysdev/openui",
+    "reported_date": "2026-12-08"
+  },
+  "bce36b03333158c56ad429ff49789367": {
+    "title": "0xPlaygrounds/rig (⭐️ 9,407)",
+    "url": "https://github.com/0xPlaygrounds/rig",
+    "reported_date": "2026-12-08"
+  },
+  "a93b2e2629777869641ae3e59c4bf240": {
+    "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
+    "url": "https://huggingface.co/papers/2612.05429",
+    "reported_date": "2026-12-08"
+  },
+  "c33c7a20779bb1cc60c796eee620404f": {
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "url": "https://huggingface.co/papers/2612.11222",
+    "reported_date": "2026-12-08"
+  },
+  "c58665f86348d1ece00daca3cf5c1706": {
+    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
+    "url": "https://huggingface.co/papers/2612.05701",
+    "reported_date": "2026-12-08"
+  },
+  "9c7b1fedd91cc4d3ab9b72e0745faadb": {
+    "title": "ManyUp: Multi-View Any Feature Upsampling",
+    "url": "https://huggingface.co/papers/2612.10935",
+    "reported_date": "2026-12-08"
   }
 }
