@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-08"
+    "reported_date": "2026-12-09"
   },
   "b8df0403ae46447ca30ee1becac56514": {
     "title": "ModelEngine-Group/nexent (⭐️ 6,286)",
@@ -13,71 +13,6 @@
     "title": "Prism-Shadow/penguin-harness (⭐️ 3,351)",
     "url": "https://github.com/Prism-Shadow/penguin-harness",
     "reported_date": "2026-11-29"
-  },
-  "89a6810517d9801524699f2fa5928534": {
-    "title": "datasette-agent 0.7a1",
-    "url": "https://simonwillison.net/2026/Nov/24/datasette-agent/",
-    "reported_date": "2026-11-24"
-  },
-  "5b234340d0a1c6d92eab0a741afeef49": {
-    "title": "datasette-charts 0.2a0",
-    "url": "https://simonwillison.net/2026/Nov/24/datasette-charts/",
-    "reported_date": "2026-11-24"
-  },
-  "e37b4cc017508a53637ba7cc9cb8b5a4": {
-    "title": "GLM-5.4: Toward Generalized Coding with Our First Loop Transformer",
-    "url": "https://simonwillison.net/2026/Nov/23/glm-54/",
-    "reported_date": "2026-11-24"
-  },
-  "3bcfa1fc446bd46b7eb33e06f69685aa": {
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "url": "https://openai.com/index/introducing-shirudo",
-    "reported_date": "2026-11-24"
-  },
-  "6ce23a4743d79ca383573de8b28d306b": {
-    "title": "langgenius/dify (⭐️ 161,815)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-24"
-  },
-  "a76a1211d8e6a95ec6fe303627cf542e": {
-    "title": "unslothai/unsloth (⭐️ 80,126)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-24"
-  },
-  "75abb19939095377f1533524543bdefc": {
-    "title": "thesysdev/openui (⭐️ 15,472)",
-    "url": "https://github.com/thesysdev/openui",
-    "reported_date": "2026-11-24"
-  },
-  "51143079e8d3a01aa645d7b0efd75558": {
-    "title": "iflytek/astron-agent (⭐️ 8,923)",
-    "url": "https://github.com/iflytek/astron-agent",
-    "reported_date": "2026-11-24"
-  },
-  "14f79c387c78fb51f4a7e023f17fd736": {
-    "title": "google/adk-java (⭐️ 1,779)",
-    "url": "https://github.com/google/adk-java",
-    "reported_date": "2026-11-24"
-  },
-  "ca7819bcf3eb9f5f0e466e22e9330249": {
-    "title": "Motion Mamba 2.0: Autoregressive Diffusion Mamba for Long-Horizon Humanoid Control",
-    "url": "https://huggingface.co/papers/2611.29897",
-    "reported_date": "2026-11-24"
-  },
-  "09f5d5cb3c5422881a718b66b217139a": {
-    "title": "Embo-Harness: Towards Understanding Frontier-Model-as-Policy Harness",
-    "url": "https://huggingface.co/papers/2611.31201",
-    "reported_date": "2026-11-24"
-  },
-  "9042ffb0ab16ed900af58b965859bfa2": {
-    "title": "3AGameFactory-Motion: Agentic Rigging and Reliable Complex Motion Generation for Diverse 3D Assets",
-    "url": "https://huggingface.co/papers/2611.30013",
-    "reported_date": "2026-11-24"
-  },
-  "f31e1db52d14fd44511608f8ba59dc2c": {
-    "title": "WeMM-Ecom: Advancing Multimodal Content Understanding for WeChat E-Commerce",
-    "url": "https://huggingface.co/papers/2611.30662",
-    "reported_date": "2026-11-24"
   },
   "6263d615bf1f2c87739e4e532ee5b0ab": {
     "title": "Three LLM inflection points in twelve months",
@@ -828,5 +763,70 @@
     "title": "ManyUp: Multi-View Any Feature Upsampling",
     "url": "https://huggingface.co/papers/2612.10935",
     "reported_date": "2026-12-08"
+  },
+  "cfdaf34a7378862c2d32acf00685537a": {
+    "title": "datasette 1.0a48",
+    "url": "https://simonwillison.net/2026/Dec/9/datasette/",
+    "reported_date": "2026-12-09"
+  },
+  "45007c47427a8f328c515db8dd83fd48": {
+    "title": "dbshare.town publishes SQLite databases via AT Protocol and Bluesky",
+    "url": "https://simonwillison.net/2026/Dec/9/dbshare-town/",
+    "reported_date": "2026-12-09"
+  },
+  "d31e796ac61e5d4c52ab156d0634f4c7": {
+    "title": "The Datasette JSON API (Datasette Advent Day 8)",
+    "url": "https://simonwillison.net/2026/Dec/8/the-datasette-json-api/",
+    "reported_date": "2026-12-09"
+  },
+  "605b82fc101256a1b730c842a9868ac8": {
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "url": "https://openai.com/index/vulnerability-response-with-ai",
+    "reported_date": "2026-12-09"
+  },
+  "a5fe6c988e5e7e30a037df52b0b7c51c": {
+    "title": "langgenius/dify (⭐️ 162,726)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-09"
+  },
+  "44e202ee020c5924f8de36a60fd0c020": {
+    "title": "unslothai/unsloth (⭐️ 82,674)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-09"
+  },
+  "a679d878025ffc62acbeb55f83b354b9": {
+    "title": "CopilotKit/CopilotKit (⭐️ 39,210)",
+    "url": "https://github.com/CopilotKit/CopilotKit",
+    "reported_date": "2026-12-09"
+  },
+  "3bac198a8198309211ac17f33d8caa5a": {
+    "title": "thesysdev/openui (⭐️ 21,901)",
+    "url": "https://github.com/thesysdev/openui",
+    "reported_date": "2026-12-09"
+  },
+  "2d8f04196f769ed39b0753e2cb85c08c": {
+    "title": "0xPlaygrounds/rig (⭐️ 9,416)",
+    "url": "https://github.com/0xPlaygrounds/rig",
+    "reported_date": "2026-12-09"
+  },
+  "a346f12ba913a6223a01ec3c82bf3df8": {
+    "title": "HarnessTax: How Much Does the Harness Matter for Coding Agents?",
+    "url": "https://huggingface.co/papers/2612.05657",
+    "reported_date": "2026-12-09"
+  },
+  "3dc410cfd98460c3fa5dcc841226775f": {
+    "title": "ZGCM-1.5-27B: A Fully Open Study of the Gains and Limits of Benchmaxxing in Post-Training",
+    "url": "https://huggingface.co/papers/2612.09708",
+    "reported_date": "2026-12-09"
+  },
+  "d654e982ae4789a1ca7c3e60f99521db": {
+    "title": "RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+    "url": "https://huggingface.co/papers/2612.12838",
+    "reported_date": "2026-12-09"
+  },
+  "e2e07497b8079aba46964931491978cb": {
+    "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
+    "url": "https://huggingface.co/papers/2612.12517",
+    "reported_date": "2026-12-09"
   }
 }
