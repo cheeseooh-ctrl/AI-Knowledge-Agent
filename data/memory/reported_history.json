@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-09"
+    "reported_date": "2026-12-10"
   },
   "b8df0403ae46447ca30ee1becac56514": {
     "title": "ModelEngine-Group/nexent (⭐️ 6,286)",
@@ -14,65 +14,10 @@
     "url": "https://github.com/Prism-Shadow/penguin-harness",
     "reported_date": "2026-11-29"
   },
-  "6263d615bf1f2c87739e4e532ee5b0ab": {
-    "title": "Three LLM inflection points in twelve months",
-    "url": "https://simonwillison.net/2026/Nov/24/llm-inflection-points/",
-    "reported_date": "2026-11-25"
-  },
-  "ed5c576f149a15541c86612cac807549": {
-    "title": "GPT 6.2 Astra Solves a Historical Mystery",
-    "url": "https://simonwillison.net/2026/Nov/24/astra-historical-mystery/",
-    "reported_date": "2026-11-25"
-  },
   "aa9fa9a5c01cd69be9c68f952cafccd8": {
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "reported_date": "2026-11-30"
-  },
-  "0851e2f8574a675d1ae4832de7967691": {
-    "title": "Searching for distant planets with Astra",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "reported_date": "2026-11-25"
-  },
-  "37d4be8cd4ae6ecc4a152c6caa1e86c7": {
-    "title": "langgenius/dify (⭐️ 161,867)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-25"
-  },
-  "4aa89ac456a5a8d5e9dd271adb0606f0": {
-    "title": "unslothai/unsloth (⭐️ 80,209)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-25"
-  },
-  "aacdb4ba55326c0e64be6c4a0dafed44": {
-    "title": "google/adk-python (⭐️ 22,345)",
-    "url": "https://github.com/google/adk-python",
-    "reported_date": "2026-11-25"
-  },
-  "69405d61985a1cfc2066bb694efa11dd": {
-    "title": "dataelement/bisheng (⭐️ 12,430)",
-    "url": "https://github.com/dataelement/bisheng",
-    "reported_date": "2026-11-25"
-  },
-  "f6b9cc00abbcd0b390ecf99af3ab7c12": {
-    "title": "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
-    "url": "https://huggingface.co/papers/2611.31358",
-    "reported_date": "2026-11-25"
-  },
-  "798d966fdc057223131b3268dc3e0517": {
-    "title": "ACAP: Asynchronous Coding Agents for Efficient Robot Control",
-    "url": "https://huggingface.co/papers/2611.31205",
-    "reported_date": "2026-11-25"
-  },
-  "80f033c78b93ab6ed4210ed8f76471cc": {
-    "title": "Self-Evolving Evaluation Environments for Computer-Use Agents",
-    "url": "https://huggingface.co/papers/2611.30962",
-    "reported_date": "2026-11-25"
-  },
-  "0e17fa3aae08363b1d3ec190a0f0bf18": {
-    "title": "Don't Sleep, Keep Watch: Proactive Perception for Computer-Use Agents",
-    "url": "https://huggingface.co/papers/2611.28947",
-    "reported_date": "2026-11-25"
   },
   "f715b1d3320c161072a78cfc3bbca5f1": {
     "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
@@ -828,5 +773,70 @@
     "title": "Speak Early, Commit Late: An Anchor-Producer Architecture for Thinking While Speaking in a Full-Duplex Voice Model",
     "url": "https://huggingface.co/papers/2612.12517",
     "reported_date": "2026-12-09"
+  },
+  "2612ffb92e4845f900428e8f4735c9ba": {
+    "title": "Quoting Claude Model 4",
+    "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+    "reported_date": "2026-12-10"
+  },
+  "b575b3ddbdb1c9a524fd15259af9431d": {
+    "title": "PSF Fundraiser campaign for 2026",
+    "url": "https://simonwillison.net/2026/Dec/10/donate/",
+    "reported_date": "2026-12-10"
+  },
+  "4b48788a3388f9fc65bb4f4fbd2d41a7": {
+    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+    "reported_date": "2026-12-10"
+  },
+  "6d3b21393396a4f52c0d1966c8660ba4": {
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "reported_date": "2026-12-10"
+  },
+  "e0f98a157824c61c1a113e354e09fcc1": {
+    "title": "unslothai/unsloth (⭐️ 83,120)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-10"
+  },
+  "f010105407228c159030bbcfbb7c9b6b": {
+    "title": "thesysdev/openui (⭐️ 22,340)",
+    "url": "https://github.com/thesysdev/openui",
+    "reported_date": "2026-12-10"
+  },
+  "0ca5eb5746c3527916c5ffacbbd5a1e3": {
+    "title": "0xPlaygrounds/rig (⭐️ 9,419)",
+    "url": "https://github.com/0xPlaygrounds/rig",
+    "reported_date": "2026-12-10"
+  },
+  "7f0c975b236354a1836b16f9550ac035": {
+    "title": "google/adk-java (⭐️ 1,797)",
+    "url": "https://github.com/google/adk-java",
+    "reported_date": "2026-12-10"
+  },
+  "1ea931ff7524fd46d6e94b6412d2edc0": {
+    "title": "legeling/PromptHub (⭐️ 1,847)",
+    "url": "https://github.com/legeling/PromptHub",
+    "reported_date": "2026-12-10"
+  },
+  "120ba849aa65f030241d06f4cdb0cba6": {
+    "title": "Coding2Anything",
+    "url": "https://huggingface.co/papers/2612.11844",
+    "reported_date": "2026-12-10"
+  },
+  "9d464993e8d11cc5d6f417caf9073b3c": {
+    "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+    "url": "https://huggingface.co/papers/2612.13820",
+    "reported_date": "2026-12-10"
+  },
+  "8eda68d4f562427eaa9564f7b4f6d715": {
+    "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+    "url": "https://huggingface.co/papers/2612.11463",
+    "reported_date": "2026-12-10"
+  },
+  "93c851090e41d07f6e8cd3dfecd4a113": {
+    "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+    "url": "https://huggingface.co/papers/2612.13082",
+    "reported_date": "2026-12-10"
   }
 }

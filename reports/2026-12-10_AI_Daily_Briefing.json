@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Quoting Claude Model 4",
+      "original_title": "Quoting Claude Model 4",
+      "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "PSF Fundraiser campaign for 2026",
+      "original_title": "PSF Fundraiser campaign for 2026",
+      "url": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "original_title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "original_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "unslothai/unsloth (⭐️ 83,120)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 83120",
+      "description": "[Python] ⭐️ 83,120 stars - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "thesysdev/openui (⭐️ 22,340)",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_or_tag": "⭐️ 22340",
+      "description": "[TypeScript] ⭐️ 22,340 stars - The Open Standard for Generative UI"
+    },
+    {
+      "name": "0xPlaygrounds/rig (⭐️ 9,419)",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "stars_or_tag": "⭐️ 9419",
+      "description": "[Rust] ⭐️ 9,419 stars - ⚙️🦀 Build modular and scalable LLM Applications in Rust"
+    },
+    {
+      "name": "google/adk-java (⭐️ 1,797)",
+      "url": "https://github.com/google/adk-java",
+      "stars_or_tag": "⭐️ 2695",
+      "description": "[Java] ⭐️ 1,797 stars - An open-source, code-first Java toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control."
+    },
+    {
+      "name": "legeling/PromptHub (⭐️ 1,847)",
+      "url": "https://github.com/legeling/PromptHub",
+      "stars_or_tag": "⭐️ 2308",
+      "description": "[TypeScript] ⭐️ 1,847 stars - 一款包含了 Prompt管理，Skill管理，Agent管理的一站式AI工具箱，助你高效管理提示词，一键分发skills ，一站式管理Agent资产，并实现云同步，备份，版本管理 | An all-in-one AI toolbox for prompt, agent, and skills management. Reuse prompts, distribute skills with one click, manage agent assets, and support cloud sync, backup, and version control"
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "Coding2Anything",
+      "original_title": "Coding2Anything",
+      "url": "https://huggingface.co/papers/2612.11844",
+      "takeaway": "论文摘要: Coding agents are extending code generation beyond software development into media production, interactive world building, and physical control. Across these settings, generated code specifies how a result is produced by defining which operations ... (HF Upvotes: 95)"
+    },
+    {
+      "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "original_title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
+      "url": "https://huggingface.co/papers/2612.13820",
+      "takeaway": "论文摘要: Vision-language models (VLMs) are increasingly used to infer human states from video. These states show through different cues, from facial expressions of emotion to changes in pulse and breathing after physical exertion. Yet existing human-centri... (HF Upvotes: 113)"
+    },
+    {
+      "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "original_title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
+      "url": "https://huggingface.co/papers/2612.11463",
+      "takeaway": "论文摘要: We introduce CausalViT, a native causal vision encoder that scales to millions of visual tokens under constant history memory while preserving fine-grained spatial semantics. At its core lies a 3:1 hybrid spatiotemporal backbone pairing intra-fram... (HF Upvotes: 95)"
+    },
+    {
+      "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "original_title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+      "url": "https://huggingface.co/papers/2612.13082",
+      "takeaway": "论文摘要: Rapid advances in reasoning and agentic capabilities are pushing large language models (LLMs) across the frontiers of science, even prompting claims of AI-assisted solutions to Millennium Prize Problems such as Navier-Stokes and the Riemann Hypoth... (HF Upvotes: 41)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 1
+  }
+}
