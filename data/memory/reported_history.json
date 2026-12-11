@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-10"
+    "reported_date": "2026-12-11"
   },
   "b8df0403ae46447ca30ee1becac56514": {
     "title": "ModelEngine-Group/nexent (⭐️ 6,286)",
@@ -18,66 +18,6 @@
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "reported_date": "2026-11-30"
-  },
-  "f715b1d3320c161072a78cfc3bbca5f1": {
-    "title": "sqlite3_rsync: Database Remote-Copy Tool For SQLite",
-    "url": "https://simonwillison.net/2026/Nov/26/sqlite3-rsync/",
-    "reported_date": "2026-11-26"
-  },
-  "f2b9428295026618d1526524bf94a0b9": {
-    "title": "Quoting Scott Aaronson",
-    "url": "https://simonwillison.net/2026/Nov/25/scott-aaronson/",
-    "reported_date": "2026-11-26"
-  },
-  "72c96ea8a6b91e438e57df5bfb745bc5": {
-    "title": "datasette-charts 0.3a0",
-    "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/",
-    "reported_date": "2026-11-26"
-  },
-  "c04de8751e0abc353d523d7e37ce04d2": {
-    "title": "How Intentful uses dots to make more time for growth",
-    "url": "https://openai.com/business/customer-stories/intentful-dots",
-    "reported_date": "2026-11-26"
-  },
-  "063f590a45bf109d8cbfb25a19e63165": {
-    "title": "langgenius/dify (⭐️ 161,932)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-26"
-  },
-  "183af6644e27a164bf68d1ee4b55bb99": {
-    "title": "bytedance/deer-flow (⭐️ 85,837)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-11-26"
-  },
-  "07d8892eaf3d455eea8ac938284d62a4": {
-    "title": "unslothai/unsloth (⭐️ 80,278)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-26"
-  },
-  "1bdc9482dfef4dc7aac63b292ff231c3": {
-    "title": "tuya/TuyaOpen (⭐️ 1,963)",
-    "url": "https://github.com/tuya/TuyaOpen",
-    "reported_date": "2026-11-26"
-  },
-  "5421c2f7361ec82640086210308ddd88": {
-    "title": "VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
-    "url": "https://huggingface.co/papers/2611.34237",
-    "reported_date": "2026-11-26"
-  },
-  "0ee5583d801debdac60bcc0bdfa4a23c": {
-    "title": "PyRUA-Dex: Learning Programmatic Policies for Dexterous Bimanual Manipulation with Coding Agents",
-    "url": "https://huggingface.co/papers/2611.33144",
-    "reported_date": "2026-11-26"
-  },
-  "6ab87d61c5f380371c080d9cbf663fa0": {
-    "title": "Sage-Med: Scaling Medical Multimodal Intelligence",
-    "url": "https://huggingface.co/papers/2611.34575",
-    "reported_date": "2026-11-26"
-  },
-  "1dad5fd309361d02dccf8be19ba8fc57": {
-    "title": "Mixture-of-Loops Transformer",
-    "url": "https://huggingface.co/papers/2611.34923",
-    "reported_date": "2026-11-26"
   },
   "ddbcef5ac05fdee9b4ab7f8984e8e8d2": {
     "title": "Quoting Jack Despain Zhou",
@@ -740,9 +680,9 @@
     "reported_date": "2026-12-09"
   },
   "a679d878025ffc62acbeb55f83b354b9": {
-    "title": "CopilotKit/CopilotKit (⭐️ 39,210)",
+    "title": "CopilotKit/CopilotKit (⭐️ 39,241)",
     "url": "https://github.com/CopilotKit/CopilotKit",
-    "reported_date": "2026-12-09"
+    "reported_date": "2026-12-11"
   },
   "3bac198a8198309211ac17f33d8caa5a": {
     "title": "thesysdev/openui (⭐️ 21,901)",
@@ -838,5 +778,65 @@
     "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
     "url": "https://huggingface.co/papers/2612.13082",
     "reported_date": "2026-12-10"
+  },
+  "ab9405062ce2a77357cc69a3dd764bbc": {
+    "title": "Unpatched critical vulnerabilities in orjson",
+    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
+    "reported_date": "2026-12-11"
+  },
+  "8ae20a9f7e370bb3a4e8a866519c4631": {
+    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
+    "reported_date": "2026-12-11"
+  },
+  "5ee7111f7fdcbcc1d327d2be624c6fb2": {
+    "title": "sqlite-utils 4.3",
+    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "reported_date": "2026-12-11"
+  },
+  "022a91cc3413de8861deba7ae136169b": {
+    "title": "Investing in San Francisco",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "reported_date": "2026-12-11"
+  },
+  "9b4e94cedd64266ff1e93b56cbfffffa": {
+    "title": "langgenius/dify (⭐️ 162,854)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-11"
+  },
+  "45da8c746e832b2df2cd9054fb6524fe": {
+    "title": "unslothai/unsloth (⭐️ 83,281)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-11"
+  },
+  "bfd1407f24ddec21dca1d14d089e3581": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 48,295)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-12-11"
+  },
+  "d2f0511b827a3242cbd99265269bc818": {
+    "title": "0xPlaygrounds/rig (⭐️ 9,427)",
+    "url": "https://github.com/0xPlaygrounds/rig",
+    "reported_date": "2026-12-11"
+  },
+  "d9aa3cb39088b1150a2cc4c6fb814e1d": {
+    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
+    "url": "https://huggingface.co/papers/2612.17246",
+    "reported_date": "2026-12-11"
+  },
+  "b013e34a5c5d9a660f7785aaddd11954": {
+    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
+    "url": "https://huggingface.co/papers/2612.17181",
+    "reported_date": "2026-12-11"
+  },
+  "bc89cddcb13d69bbd4fac1750f2e3a42": {
+    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
+    "url": "https://huggingface.co/papers/2612.14777",
+    "reported_date": "2026-12-11"
+  },
+  "c80534b5eab4d67bfcb8af10a940ff54": {
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "url": "https://huggingface.co/papers/2612.17172",
+    "reported_date": "2026-12-11"
   }
 }
