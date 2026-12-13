@@ -2,12 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-12"
-  },
-  "b8df0403ae46447ca30ee1becac56514": {
-    "title": "ModelEngine-Group/nexent (⭐️ 6,286)",
-    "url": "https://github.com/ModelEngine-Group/nexent",
-    "reported_date": "2026-11-28"
+    "reported_date": "2026-12-13"
   },
   "504821bf75f3db4e9680186a77f5ac4c": {
     "title": "Prism-Shadow/penguin-harness (⭐️ 3,351)",
@@ -18,11 +13,6 @@
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "reported_date": "2026-11-30"
-  },
-  "ddbcef5ac05fdee9b4ab7f8984e8e8d2": {
-    "title": "Quoting Jack Despain Zhou",
-    "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/",
-    "reported_date": "2026-11-28"
   },
   "434978f9bea06ffdf5ede3a897495410": {
     "title": "langchain-ai/open-swe (⭐️ 11,289)",
@@ -39,35 +29,10 @@
     "url": "https://huggingface.co/papers/2611.34051",
     "reported_date": "2026-11-29"
   },
-  "85b08a6ce37bcc84cf4f961eb66c4b6b": {
-    "title": "datasette-mcp 0.4",
-    "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
-    "reported_date": "2026-11-28"
-  },
   "e60163913fb52793868bacfe29dc011f": {
     "title": "datasette-charts 0.4a0",
     "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
     "reported_date": "2026-11-29"
-  },
-  "62804caa8d5b241c61eb0decd4ffbdce": {
-    "title": "bytedance/deer-flow (⭐️ 85,889)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-11-28"
-  },
-  "37e7454dee19afa55cab183a21171e5f": {
-    "title": "hiyouga/LlamaFactory (⭐️ 76,314)",
-    "url": "https://github.com/hiyouga/LlamaFactory",
-    "reported_date": "2026-11-28"
-  },
-  "716b6ff0311990e6bd1c3f03dd1e30d5": {
-    "title": "AstrBotDevs/AstrBot (⭐️ 47,669)",
-    "url": "https://github.com/AstrBotDevs/AstrBot",
-    "reported_date": "2026-11-28"
-  },
-  "38df1985b1003af29f96fb032cc251a4": {
-    "title": "thesysdev/openui (⭐️ 15,561)",
-    "url": "https://github.com/thesysdev/openui",
-    "reported_date": "2026-11-28"
   },
   "0a7197edb11ab4260e119a3765b0d53c": {
     "title": "Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
@@ -78,16 +43,6 @@
     "title": "What a Forecasting Leaderboard Can Establish: Resolution Reporting for Zero-Shot Time-Series Models",
     "url": "https://huggingface.co/papers/2611.31619",
     "reported_date": "2026-11-29"
-  },
-  "3d34559d2d71ebe81cf9850509e80551": {
-    "title": "Entangle: Scaling Human-Video In-Context World-Action Models across Unseen Tasks and Contexts",
-    "url": "https://huggingface.co/papers/2611.28732",
-    "reported_date": "2026-11-28"
-  },
-  "c7cd901e8ef89b25ab71fcf035524158": {
-    "title": "StateWeaver: Multi-Agent Coordination of Story-State Transitions for Long-Horizon Video Generation",
-    "url": "https://huggingface.co/papers/2611.34290",
-    "reported_date": "2026-11-28"
   },
   "7992482cef429df6536bd4d2c79a82b9": {
     "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
@@ -782,22 +737,22 @@
   "d9aa3cb39088b1150a2cc4c6fb814e1d": {
     "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
     "url": "https://huggingface.co/papers/2612.17246",
-    "reported_date": "2026-12-11"
+    "reported_date": "2026-12-13"
   },
   "b013e34a5c5d9a660f7785aaddd11954": {
     "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
     "url": "https://huggingface.co/papers/2612.17181",
-    "reported_date": "2026-12-11"
+    "reported_date": "2026-12-13"
   },
   "bc89cddcb13d69bbd4fac1750f2e3a42": {
     "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
     "url": "https://huggingface.co/papers/2612.14777",
-    "reported_date": "2026-12-11"
+    "reported_date": "2026-12-13"
   },
   "c80534b5eab4d67bfcb8af10a940ff54": {
     "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
     "url": "https://huggingface.co/papers/2612.17172",
-    "reported_date": "2026-12-11"
+    "reported_date": "2026-12-13"
   },
   "ea8f42efbf358e123b3684a7e0006d1c": {
     "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
@@ -863,5 +818,50 @@
     "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
     "url": "https://huggingface.co/papers/2612.16918",
     "reported_date": "2026-12-12"
+  },
+  "702311b3503669f229505a55437b5e23": {
+    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+    "reported_date": "2026-12-13"
+  },
+  "e2534964fa997e7131c34f3c24f4f63e": {
+    "title": "datasette-auth-atproto 0.1",
+    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+    "reported_date": "2026-12-13"
+  },
+  "88225628d209c68cbca7a672551cca22": {
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "reported_date": "2026-12-13"
+  },
+  "84264344b8f73ecc0f75a1748761bb47": {
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "reported_date": "2026-12-13"
+  },
+  "9903c6206c9f71b0433e453a7485f42d": {
+    "title": "langgenius/dify (⭐️ 162,964)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-13"
+  },
+  "3b8e279a289e93427319fc906a2b306c": {
+    "title": "bytedance/deer-flow (⭐️ 86,404)",
+    "url": "https://github.com/bytedance/deer-flow",
+    "reported_date": "2026-12-13"
+  },
+  "f0b456d30b348c3402dc68dac84ecc8e": {
+    "title": "unslothai/unsloth (⭐️ 83,773)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-13"
+  },
+  "9bd488fb2de448336025a1bb58270b89": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 48,360)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-12-13"
+  },
+  "6d9afb7f16e150384737a8d70f6d29b0": {
+    "title": "looplj/axonhub (⭐️ 5,546)",
+    "url": "https://github.com/looplj/axonhub",
+    "reported_date": "2026-12-13"
   }
 }
