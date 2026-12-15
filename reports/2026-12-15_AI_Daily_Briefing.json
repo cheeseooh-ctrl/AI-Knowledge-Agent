@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "original_title": "Ask HN: How do I stop getting dumber",
+      "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "original_title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Quoting Sarah Drasner",
+      "original_title": "Quoting Sarah Drasner",
+      "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "original_title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier f",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "langgenius/dify (⭐️ 163,118)",
+      "url": "https://github.com/langgenius/dify",
+      "stars_or_tag": "⭐️ 244677",
+      "description": "[Python] ⭐️ 163,118 stars - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+    },
+    {
+      "name": "unslothai/unsloth (⭐️ 84,185)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 84185",
+      "description": "[Python] ⭐️ 84,185 stars - Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "google/adk-python (⭐️ 22,673)",
+      "url": "https://github.com/google/adk-python",
+      "stars_or_tag": "⭐️ 34009",
+      "description": "[Python] ⭐️ 22,673 stars - An open-source, code-first Python toolkit for building, evaluating, and deploying sophisticated AI agents with flexibility and control."
+    },
+    {
+      "name": "0xPlaygrounds/rig (⭐️ 9,466)",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "stars_or_tag": "⭐️ 9466",
+      "description": "[Rust] ⭐️ 9,466 stars - ⚙️🦀 Build modular and scalable LLM Applications in Rust"
+    },
+    {
+      "name": "BitterSecurity/Decepticon (⭐️ 15,586)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_or_tag": "⭐️ 3896",
+      "description": "[Python] ⭐️ 15,586 stars - Autonomous Hacking Agent for Red Team"
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "original_title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+      "url": "https://huggingface.co/papers/2612.18501",
+      "takeaway": "论文摘要: Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown. We introduce OpenPhysics-Bench, a benchmark of 50 research tasks ac... (HF Upvotes: 101)"
+    },
+    {
+      "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "original_title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+      "url": "https://huggingface.co/papers/2612.19038",
+      "takeaway": "论文摘要: Multimodal large language models (MLLMs) have established a general-purpose interface for visual-language understanding, enabling strong performance across various vision tasks. However, most existing MLLMs remain fundamentally 2D-centric. These p... (HF Upvotes: 68)"
+    },
+    {
+      "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+      "original_title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+      "url": "https://huggingface.co/papers/2612.19433",
+      "takeaway": "论文摘要: Practical optical character recognition (OCR) should return both the text in an image and its location accurately and efficiently across scenes, documents, and languages. General vision-language models (VLMs) can hallucinate text, struggle with te... (HF Upvotes: 36)"
+    },
+    {
+      "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "original_title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+      "url": "https://huggingface.co/papers/2612.21728",
+      "takeaway": "论文摘要: World action models (WAMs) learn robotic manipulation through joint visual prediction and action generation. Yet reconstructing scene appearance does not explicitly constrain the relative 3D positions of the gripper, the object, and the placement ... (HF Upvotes: 43)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 3
+  }
+}

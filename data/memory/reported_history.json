@@ -2,77 +2,12 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-14"
-  },
-  "aa9fa9a5c01cd69be9c68f952cafccd8": {
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "reported_date": "2026-11-30"
+    "reported_date": "2026-12-15"
   },
   "434978f9bea06ffdf5ede3a897495410": {
     "title": "langchain-ai/open-swe (⭐️ 11,289)",
     "url": "https://github.com/langchain-ai/open-swe",
     "reported_date": "2026-12-07"
-  },
-  "7992482cef429df6536bd4d2c79a82b9": {
-    "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "reported_date": "2026-11-30"
-  },
-  "4350422031a268a8fd0f51bd9b67a999": {
-    "title": "Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison",
-    "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
-    "reported_date": "2026-11-30"
-  },
-  "0a0f88a915b7d7ca5eda9f2882e7abaa": {
-    "title": "sqlite-utils 4.2.2",
-    "url": "https://simonwillison.net/2026/Nov/29/sqlite-utils/",
-    "reported_date": "2026-11-30"
-  },
-  "48b4f0fc4d81dc110c26b43ea08310de": {
-    "title": "langgenius/dify (⭐️ 162,142)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-11-30"
-  },
-  "349ea75a08191321ff43cbc3c4380776": {
-    "title": "unslothai/unsloth (⭐️ 80,527)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-11-30"
-  },
-  "2cb3fa145f4e79c767342b1c581550ee": {
-    "title": "dataelement/bisheng (⭐️ 12,462)",
-    "url": "https://github.com/dataelement/bisheng",
-    "reported_date": "2026-11-30"
-  },
-  "0bc73d2e9f8a1d6bea400d3385f83c89": {
-    "title": "e2b-dev/E2B (⭐️ 15,071)",
-    "url": "https://github.com/e2b-dev/E2B",
-    "reported_date": "2026-11-30"
-  },
-  "fe242166ee300c3979076100aae46f16": {
-    "title": "thesysdev/openui (⭐️ 15,601)",
-    "url": "https://github.com/thesysdev/openui",
-    "reported_date": "2026-11-30"
-  },
-  "9eac7502cf240b28021e82e06bf2de0b": {
-    "title": "BaseRSI: Recursive Self-Improvement of a Base Vision-Language Model via Training-Free Harness Internalization",
-    "url": "https://huggingface.co/papers/2611.24578",
-    "reported_date": "2026-11-30"
-  },
-  "70ba104fd166562934e306901e74c6df": {
-    "title": "EponaX: Recipes for Training and Deploying World-Action Models in the Real World",
-    "url": "https://huggingface.co/papers/2611.35081",
-    "reported_date": "2026-11-30"
-  },
-  "cba1d55f04bb6bed9d8557c037cfaa02": {
-    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
-    "url": "https://huggingface.co/papers/2611.36088",
-    "reported_date": "2026-11-30"
-  },
-  "2d7fbc48a0f1f9bf50450d4dd8665734": {
-    "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-    "url": "https://huggingface.co/papers/2611.37375",
-    "reported_date": "2026-11-30"
   },
   "ef70354a2d90c8c707e3108b9ffcd659": {
     "title": "Quoting Josh Dunsterville",
@@ -295,9 +230,9 @@
     "reported_date": "2026-12-05"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 7,343)",
+    "title": "BitterSecurity/Decepticon (⭐️ 15,586)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-05"
+    "reported_date": "2026-12-15"
   },
   "e9242e6580f981370d2082acd54be668": {
     "title": "azorng/goose.nvim (⭐️ 317)",
@@ -873,5 +808,65 @@
     "title": "Benchmarking and Improving Robot Policies under Timing Shifts of Uncontrolled Partners",
     "url": "https://huggingface.co/papers/2612.17541",
     "reported_date": "2026-12-14"
+  },
+  "78b1aec0ec6be74d04c79868d674e557": {
+    "title": "Ask HN: How do I stop getting dumber",
+    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+    "reported_date": "2026-12-15"
+  },
+  "d1dc74c69d7e23793af603b6bd1b23a3": {
+    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+    "reported_date": "2026-12-15"
+  },
+  "ee01567e1535656428027a13a44f907d": {
+    "title": "Quoting Sarah Drasner",
+    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+    "reported_date": "2026-12-15"
+  },
+  "9144e81e13ac7fcf67755ff881e124f2": {
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "reported_date": "2026-12-15"
+  },
+  "8616fe423c219ad7d7d20bd62f78b2e7": {
+    "title": "langgenius/dify (⭐️ 163,118)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-15"
+  },
+  "fed9d95a6bab6540fd1d19c77bed9ded": {
+    "title": "unslothai/unsloth (⭐️ 84,185)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-15"
+  },
+  "d597305b7d01b4c7a2bd7ffa2a767b02": {
+    "title": "google/adk-python (⭐️ 22,673)",
+    "url": "https://github.com/google/adk-python",
+    "reported_date": "2026-12-15"
+  },
+  "9e5b57262d3825389fce106e27b139ad": {
+    "title": "0xPlaygrounds/rig (⭐️ 9,466)",
+    "url": "https://github.com/0xPlaygrounds/rig",
+    "reported_date": "2026-12-15"
+  },
+  "628d4ac63d2f73d575959b1462ba5b73": {
+    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+    "url": "https://huggingface.co/papers/2612.18501",
+    "reported_date": "2026-12-15"
+  },
+  "b7256c59cec12de28b31390ccb530985": {
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "url": "https://huggingface.co/papers/2612.19038",
+    "reported_date": "2026-12-15"
+  },
+  "a6cebaf058d95fc4d10684decea8a629": {
+    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
+    "url": "https://huggingface.co/papers/2612.19433",
+    "reported_date": "2026-12-15"
+  },
+  "ad44a0e754d462d5ad7ced4d115ff760": {
+    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
+    "url": "https://huggingface.co/papers/2612.21728",
+    "reported_date": "2026-12-15"
   }
 }
