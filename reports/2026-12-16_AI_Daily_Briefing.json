@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "original_title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "original_title": "datasette-agent-sandbox-sprites 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "datasette 1.0a49",
+      "original_title": "datasette 1.0a49",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "A more helpful creative agent in Google Flow",
+      "original_title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "Google Flow agent enters experimental preview for AI Ultra, helping turn briefs into finished multi-",
+        "来自权威发布渠道：Google AI Blog"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "unslothai/unsloth (⭐️ 84,312)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 84312",
+      "description": "[Python] ⭐️ 84,312 stars - Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "thesysdev/openui (⭐️ 24,081)",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_or_tag": "⭐️ 24081",
+      "description": "[TypeScript] ⭐️ 24,081 stars - The Open Standard for Generative UI"
+    },
+    {
+      "name": "googleapis/mcp-toolbox (⭐️ 17,269)",
+      "url": "https://github.com/googleapis/mcp-toolbox",
+      "stars_or_tag": "⭐️ 4316",
+      "description": "[Go] ⭐️ 17,269 stars - MCP Toolbox for Databases is an open source MCP server for databases."
+    },
+    {
+      "name": "BitterSecurity/Decepticon (⭐️ 17,159)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_or_tag": "⭐️ 4288",
+      "description": "[Python] ⭐️ 17,159 stars - Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "name": "Prism-Shadow/penguin-harness (⭐️ 3,918)",
+      "url": "https://github.com/Prism-Shadow/penguin-harness",
+      "stars_or_tag": "⭐️ 978",
+      "description": "[TypeScript] ⭐️ 3,918 stars - 🐧 Self-Evolving Harness OS for RSI"
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "360°-JEPA: Latent Prediction Is All You Need",
+      "original_title": "360°-JEPA: Latent Prediction Is All You Need",
+      "url": "https://huggingface.co/papers/2612.22573",
+      "takeaway": "论文摘要: Can plain pretrained visual encoders master 360^circ panoramic geometry through latent prediction alone? On a sphere, 3D camera rotation neither occludes surfaces nor depends on scene depth: every viewing direction retains its physical identity wh... (HF Upvotes: 139)"
+    },
+    {
+      "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "original_title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+      "url": "https://huggingface.co/papers/2612.22396",
+      "takeaway": "论文摘要: Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely HiDream-O1-Video and HiDream-A1, as complementary paths t... (HF Upvotes: 59)"
+    },
+    {
+      "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "original_title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+      "url": "https://huggingface.co/papers/2612.22951",
+      "takeaway": "论文摘要: We aim for a world that is not authored in advance but grows wherever the user goes. Such a just-in-time world must create new regions before the user arrives, respond to interactions, and keep evolving outside the current view. Video models gener... (HF Upvotes: 54)"
+    },
+    {
+      "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "original_title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+      "url": "https://huggingface.co/papers/2612.11004",
+      "takeaway": "论文摘要: Natural human-AI interaction in real-world settings is inherently audio-visual and full-duplex: whether speaking or silent, an assistant must continuously integrate incoming audio and visual streams to determine when to change its behavior and whe... (HF Upvotes: 34)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 4
+  }
+}

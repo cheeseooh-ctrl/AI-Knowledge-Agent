@@ -2,72 +2,12 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-15"
+    "reported_date": "2026-12-16"
   },
   "434978f9bea06ffdf5ede3a897495410": {
     "title": "langchain-ai/open-swe (⭐️ 11,289)",
     "url": "https://github.com/langchain-ai/open-swe",
     "reported_date": "2026-12-07"
-  },
-  "ef70354a2d90c8c707e3108b9ffcd659": {
-    "title": "Quoting Josh Dunsterville",
-    "url": "https://simonwillison.net/2026/Dec/1/josh-dunsterville/",
-    "reported_date": "2026-12-01"
-  },
-  "31b4e14e1da21d35179c7d92c6584775": {
-    "title": "Week Progress",
-    "url": "https://simonwillison.net/2026/Nov/30/week-progress/",
-    "reported_date": "2026-12-01"
-  },
-  "3b24e4a7cb0ca94ff7461438daee27c8": {
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "url": "https://openai.com/business/customer-stories/netomi-2026",
-    "reported_date": "2026-12-01"
-  },
-  "75e07b60b2ee1790c04bbd68d01161c1": {
-    "title": "How agents are reshaping software engineering",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-    "reported_date": "2026-12-01"
-  },
-  "4280ef08b873b014e3b72d673f9e2d5f": {
-    "title": "langgenius/dify (⭐️ 162,231)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-01"
-  },
-  "a2f92e7eeec38af4685cd7e5156a26d8": {
-    "title": "bytedance/deer-flow (⭐️ 86,038)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-12-01"
-  },
-  "d7435264d25c94f0db8d5ead273c23dc": {
-    "title": "unslothai/unsloth (⭐️ 80,591)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-01"
-  },
-  "813d899dfda0b0a6d027269a09ed5c1f": {
-    "title": "AstrBotDevs/AstrBot (⭐️ 47,820)",
-    "url": "https://github.com/AstrBotDevs/AstrBot",
-    "reported_date": "2026-12-01"
-  },
-  "16fc65a016b74a6e034e1a20d41e311c": {
-    "title": "When Does Temporal Grounding Help Video Reasoning?",
-    "url": "https://huggingface.co/papers/2611.37452",
-    "reported_date": "2026-12-01"
-  },
-  "a9da7d942305bd1a6a657691e0afaf0e": {
-    "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
-    "url": "https://huggingface.co/papers/2611.40972",
-    "reported_date": "2026-12-01"
-  },
-  "fdc92f586b318fff320dccc76b0a2f04": {
-    "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
-    "url": "https://huggingface.co/papers/2611.41909",
-    "reported_date": "2026-12-01"
-  },
-  "9938794aab00ed60de5c794ad484165e": {
-    "title": "Vision in the Era of Agents: Toward Recursive Self-Improvement",
-    "url": "https://huggingface.co/papers/2611.41879",
-    "reported_date": "2026-12-01"
   },
   "e4597b71b10af155aed78ced1867a147": {
     "title": "Large CSV imports in Datasette (Datasette Advent Day 1)",
@@ -170,9 +110,9 @@
     "reported_date": "2026-12-04"
   },
   "8995a4ac442504ddae317a3bedf14371": {
-    "title": "googleapis/mcp-toolbox (⭐️ 17,055)",
+    "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
     "url": "https://github.com/googleapis/mcp-toolbox",
-    "reported_date": "2026-12-04"
+    "reported_date": "2026-12-16"
   },
   "72fb0a3d4d150685b752b85762d9e46a": {
     "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
@@ -230,9 +170,9 @@
     "reported_date": "2026-12-05"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 15,586)",
+    "title": "BitterSecurity/Decepticon (⭐️ 17,159)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-15"
+    "reported_date": "2026-12-16"
   },
   "e9242e6580f981370d2082acd54be668": {
     "title": "azorng/goose.nvim (⭐️ 317)",
@@ -785,9 +725,9 @@
     "reported_date": "2026-12-14"
   },
   "504821bf75f3db4e9680186a77f5ac4c": {
-    "title": "Prism-Shadow/penguin-harness (⭐️ 3,893)",
+    "title": "Prism-Shadow/penguin-harness (⭐️ 3,918)",
     "url": "https://github.com/Prism-Shadow/penguin-harness",
-    "reported_date": "2026-12-14"
+    "reported_date": "2026-12-16"
   },
   "04544064ded69de8099d6ae2c5c672bf": {
     "title": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
@@ -868,5 +808,55 @@
     "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
     "url": "https://huggingface.co/papers/2612.21728",
     "reported_date": "2026-12-15"
+  },
+  "70ea5a40196ddbfc4bbdf59741037b25": {
+    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
+    "reported_date": "2026-12-16"
+  },
+  "522230b14fb972869ef992bbe65bcc3e": {
+    "title": "datasette-agent-sandbox-sprites 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
+    "reported_date": "2026-12-16"
+  },
+  "860705966e2f3adc78a8a2e278d22838": {
+    "title": "datasette 1.0a49",
+    "url": "https://simonwillison.net/2026/Dec/16/datasette/",
+    "reported_date": "2026-12-16"
+  },
+  "e8cf6d982341ecdc1497ebda39845c6a": {
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "reported_date": "2026-12-16"
+  },
+  "ed331340b59bfec4b055ca3690588228": {
+    "title": "unslothai/unsloth (⭐️ 84,312)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-16"
+  },
+  "4676cd04e1e825097a9238711148e015": {
+    "title": "thesysdev/openui (⭐️ 24,081)",
+    "url": "https://github.com/thesysdev/openui",
+    "reported_date": "2026-12-16"
+  },
+  "7434fe0729f6390748a6e67cde522f22": {
+    "title": "360°-JEPA: Latent Prediction Is All You Need",
+    "url": "https://huggingface.co/papers/2612.22573",
+    "reported_date": "2026-12-16"
+  },
+  "fb5dc594dfc826d89dfd98230e36a232": {
+    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+    "url": "https://huggingface.co/papers/2612.22396",
+    "reported_date": "2026-12-16"
+  },
+  "43d565bc9c6bdd24a5d147eec4673873": {
+    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
+    "url": "https://huggingface.co/papers/2612.22951",
+    "reported_date": "2026-12-16"
+  },
+  "f3765728bfc3ebdf3008d0be7766b6e2": {
+    "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
+    "url": "https://huggingface.co/papers/2612.11004",
+    "reported_date": "2026-12-16"
   }
 }
