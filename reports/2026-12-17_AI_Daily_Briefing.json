@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "original_title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "xkcd 3338: Internet Friends",
+      "original_title": "xkcd 3338: Internet Friends",
+      "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "original_title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into ph",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "original_title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned ab",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "langgenius/dify (⭐️ 163,196)",
+      "url": "https://github.com/langgenius/dify",
+      "stars_or_tag": "⭐️ 244794",
+      "description": "[Python] ⭐️ 163,196 stars - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+    },
+    {
+      "name": "bytedance/deer-flow (⭐️ 86,546)",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars_or_tag": "⭐️ 173092",
+      "description": "[Python] ⭐️ 86,546 stars - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+    },
+    {
+      "name": "unslothai/unsloth (⭐️ 84,405)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 84405",
+      "description": "[Python] ⭐️ 84,405 stars - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "BitterSecurity/Decepticon (⭐️ 18,254)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_or_tag": "⭐️ 4562",
+      "description": "[Python] ⭐️ 18,254 stars - Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "name": "Agent-Field/agentfield (⭐️ 2,715)",
+      "url": "https://github.com/Agent-Field/agentfield",
+      "stars_or_tag": "⭐️ 3393",
+      "description": "[Go] ⭐️ 2,715 stars - Build, run and scale AI agents like API and microservices"
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "original_title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+      "url": "https://huggingface.co/papers/2612.11568",
+      "takeaway": "论文摘要: AI assistants often produce on-topic responses packed with content outside a user's immediate attention, forcing users to sift for what matters. This attention misalignment creates substantial communication friction and collaborative cost. To stud... (HF Upvotes: 47)"
+    },
+    {
+      "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "original_title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
+      "url": "https://huggingface.co/papers/2612.21936",
+      "takeaway": "论文摘要: As Embodied AI advances in perception, prediction, and control, safety evaluation becomes increasingly critical before real-world deployment. Yet existing safety evaluations primarily emphasize machine-centric safety, which focuses on robotic moti... (HF Upvotes: 25)"
+    },
+    {
+      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "original_title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
+      "url": "https://huggingface.co/papers/2612.21769",
+      "takeaway": "论文摘要: Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commit... (HF Upvotes: 22)"
+    },
+    {
+      "title": "Finding scientific opportunities for artificial intelligence",
+      "original_title": "Finding scientific opportunities for artificial intelligence",
+      "url": "https://huggingface.co/papers/2612.23625",
+      "takeaway": "论文摘要: Artificial intelligence (AI) has advanced science largely by addressing predefined tasks, yet identifying where AI could further advance scientific knowledge remains challenging. We developed AI Science Navigator to identify research opportunities... (HF Upvotes: 22)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 4
+  }
+}
