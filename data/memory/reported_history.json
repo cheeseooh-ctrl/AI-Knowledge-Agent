@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-17"
+    "reported_date": "2026-12-18"
   },
   "434978f9bea06ffdf5ede3a897495410": {
     "title": "langchain-ai/open-swe (⭐️ 11,289)",
@@ -858,5 +858,70 @@
     "title": "Finding scientific opportunities for artificial intelligence",
     "url": "https://huggingface.co/papers/2612.23625",
     "reported_date": "2026-12-17"
+  },
+  "de62383b8f2526aa60610352387b1248": {
+    "title": "Quoting Gilad Edelman",
+    "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+    "reported_date": "2026-12-18"
+  },
+  "38f7372481823ae4de2e940cf076f808": {
+    "title": "UK mountains in the Grand Canyon",
+    "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+    "reported_date": "2026-12-18"
+  },
+  "2e1f811d325e55a315a5cb577c2eb061": {
+    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+    "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+    "reported_date": "2026-12-18"
+  },
+  "e96b592de1c12f20c209575ebb272c13": {
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "reported_date": "2026-12-18"
+  },
+  "436e19242100abff553c4178acca2dbd": {
+    "title": "langgenius/dify (⭐️ 163,262)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-18"
+  },
+  "25280f5f732b2f52069f6aea5b650178": {
+    "title": "unslothai/unsloth (⭐️ 84,522)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-18"
+  },
+  "60dfdbf3b027812b5e65ddfe0eef26e5": {
+    "title": "Tencent/WeKnora (⭐️ 39,657)",
+    "url": "https://github.com/Tencent/WeKnora",
+    "reported_date": "2026-12-18"
+  },
+  "ce9d3ddbe3dafa230ba8c0cfbfd332c8": {
+    "title": "google/adk-js (⭐️ 1,534)",
+    "url": "https://github.com/google/adk-js",
+    "reported_date": "2026-12-18"
+  },
+  "085a2ebdb2923a090a61053a84f6feda": {
+    "title": "ontogr/agentic-graphrag (⭐️ 209)",
+    "url": "https://github.com/ontogr/agentic-graphrag",
+    "reported_date": "2026-12-18"
+  },
+  "45544e9757a402108ff4a24231fb314b": {
+    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+    "url": "https://huggingface.co/papers/2612.25958",
+    "reported_date": "2026-12-18"
+  },
+  "c24bc57d233c8c671ec692b6ccda6919": {
+    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
+    "url": "https://huggingface.co/papers/2612.26709",
+    "reported_date": "2026-12-18"
+  },
+  "79800bc8603038b39a4217345782a6a7": {
+    "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
+    "url": "https://huggingface.co/papers/2611.09218",
+    "reported_date": "2026-12-18"
+  },
+  "7c7730b35d40950f5863bb55dbbc4b0c": {
+    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
+    "url": "https://huggingface.co/papers/2612.26075",
+    "reported_date": "2026-12-18"
   }
 }
