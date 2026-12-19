@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "original_title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+      "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "datasette-import-from-url 0.1a1",
+      "original_title": "datasette-import-from-url 0.1a1",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "datasette-open-data-search 0.1a0",
+      "original_title": "datasette-open-data-search 0.1a0",
+      "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "original_title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing ex",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "bytedance/deer-flow (⭐️ 86,611)",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars_or_tag": "⭐️ 173222",
+      "description": "[Python] ⭐️ 86,611 stars - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+    },
+    {
+      "name": "unslothai/unsloth (⭐️ 84,647)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 84647",
+      "description": "[Python] ⭐️ 84,647 stars - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "zeroclaw-labs/zeroclaw (⭐️ 33,820)",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "stars_or_tag": "⭐️ 33820",
+      "description": "[Rust] ⭐️ 33,820 stars - Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀"
+    },
+    {
+      "name": "MemTensor/MemOS (⭐️ 12,671)",
+      "url": "https://github.com/MemTensor/MemOS",
+      "stars_or_tag": "⭐️ 19006",
+      "description": "[TypeScript] ⭐️ 12,671 stars - Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support."
+    },
+    {
+      "name": "ModelEngine-Group/nexent (⭐️ 6,424)",
+      "url": "https://github.com/ModelEngine-Group/nexent",
+      "stars_or_tag": "⭐️ 9636",
+      "description": "[Python] ⭐️ 6,424 stars - Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes."
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "original_title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+      "url": "https://huggingface.co/papers/2612.23279",
+      "takeaway": "论文摘要: Speech deepfake detectors that look solved on their own benchmark break down on audio from new generators, languages and channels, which is exactly where they are needed. We present AASIST4, a speech deepfake detector that generalises: a W2V-BERT ... (HF Upvotes: 340)"
+    },
+    {
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "original_title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "url": "https://huggingface.co/papers/2612.28817",
+      "takeaway": "论文摘要: How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels... (HF Upvotes: 73)"
+    },
+    {
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "original_title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "url": "https://huggingface.co/papers/2612.29160",
+      "takeaway": "论文摘要: Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices c... (HF Upvotes: 63)"
+    },
+    {
+      "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "original_title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+      "url": "https://huggingface.co/papers/2612.29005",
+      "takeaway": "论文摘要: In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or gener... (HF Upvotes: 41)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 2
+  }
+}

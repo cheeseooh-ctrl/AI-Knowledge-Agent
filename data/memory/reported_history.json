@@ -2,77 +2,22 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-18"
+    "reported_date": "2026-12-19"
   },
   "434978f9bea06ffdf5ede3a897495410": {
     "title": "langchain-ai/open-swe (⭐️ 11,289)",
     "url": "https://github.com/langchain-ai/open-swe",
     "reported_date": "2026-12-07"
   },
-  "0518046467360463fb1b0ef6db7ddffc": {
-    "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
-    "url": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
-    "reported_date": "2026-12-04"
-  },
-  "c26518ac83d4887e2262c7d895a3ce1e": {
-    "title": "datasette-graphql 3.1a0",
-    "url": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
-    "reported_date": "2026-12-04"
-  },
-  "9eec4e028cbdda4926f57148003f2d52": {
-    "title": "Quoting Matthew Prince",
-    "url": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
-    "reported_date": "2026-12-04"
-  },
-  "812596ecb118dde89989cf3ed6154c7b": {
-    "title": "How we measure alignment",
-    "url": "https://openai.com/index/how-we-measure-alignment",
-    "reported_date": "2026-12-04"
-  },
-  "b76de2de738c48cb5bfc8c932d66b742": {
-    "title": "bytedance/deer-flow (⭐️ 86,107)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-12-04"
-  },
-  "7c73448a374028966b6bc89512e8d69a": {
-    "title": "unslothai/unsloth (⭐️ 80,712)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-04"
-  },
   "8c0cde96c2b20eaadd590d8693c27b34": {
     "title": "CopilotKit/CopilotKit (⭐️ 39,189)",
     "url": "https://github.com/CopilotKit/CopilotKit",
     "reported_date": "2026-12-08"
   },
-  "6389ae6b56092ae532a8e57facad1ee5": {
-    "title": "google/adk-python (⭐️ 22,516)",
-    "url": "https://github.com/google/adk-python",
-    "reported_date": "2026-12-04"
-  },
   "8995a4ac442504ddae317a3bedf14371": {
     "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
     "url": "https://github.com/googleapis/mcp-toolbox",
     "reported_date": "2026-12-16"
-  },
-  "72fb0a3d4d150685b752b85762d9e46a": {
-    "title": "EmbodiVerse: Benchmarking General Physical Intelligence for Open-World Embodiments",
-    "url": "https://huggingface.co/papers/2612.04362",
-    "reported_date": "2026-12-04"
-  },
-  "3121c06ef119f0b94a5b7970120c0a6d": {
-    "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-    "url": "https://huggingface.co/papers/2612.01618",
-    "reported_date": "2026-12-04"
-  },
-  "4371472a0459b944c89cc9f97b159785": {
-    "title": "DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
-    "url": "https://huggingface.co/papers/2612.03900",
-    "reported_date": "2026-12-04"
-  },
-  "b8c21d06ae46f230699f5a8f4aea6edf": {
-    "title": "Seeing Motion from the Right Perspective: Improving MLLMs with Question-Aligned Relative Trajectories for 4D Understanding",
-    "url": "https://huggingface.co/papers/2612.04349",
-    "reported_date": "2026-12-04"
   },
   "e82185884dbe2f2d43d8ccfb51e53bbf": {
     "title": "Quoting Lawrence Lessig",
@@ -923,5 +868,70 @@
     "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
     "url": "https://huggingface.co/papers/2612.26075",
     "reported_date": "2026-12-18"
+  },
+  "af3e1b09a5c060ee0b2076052ad1eded": {
+    "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
+    "url": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+    "reported_date": "2026-12-19"
+  },
+  "f022dec461946762bce5c186df49492c": {
+    "title": "datasette-import-from-url 0.1a1",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
+    "reported_date": "2026-12-19"
+  },
+  "bd5eb40304f23d8689bbeee8fed2dcfb": {
+    "title": "datasette-open-data-search 0.1a0",
+    "url": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
+    "reported_date": "2026-12-19"
+  },
+  "1d02914cde015ff2e2cbb029cbead05d": {
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "reported_date": "2026-12-19"
+  },
+  "c97e3294e114d8c519596253c10b329d": {
+    "title": "bytedance/deer-flow (⭐️ 86,611)",
+    "url": "https://github.com/bytedance/deer-flow",
+    "reported_date": "2026-12-19"
+  },
+  "87a8f1babc7d1857c5d0f2a35b651d66": {
+    "title": "unslothai/unsloth (⭐️ 84,647)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-19"
+  },
+  "fd50c71747611aefbb9ec289502b2d43": {
+    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,820)",
+    "url": "https://github.com/zeroclaw-labs/zeroclaw",
+    "reported_date": "2026-12-19"
+  },
+  "a5cf418348849c2e51f4322f3c5e87ca": {
+    "title": "MemTensor/MemOS (⭐️ 12,671)",
+    "url": "https://github.com/MemTensor/MemOS",
+    "reported_date": "2026-12-19"
+  },
+  "b8df0403ae46447ca30ee1becac56514": {
+    "title": "ModelEngine-Group/nexent (⭐️ 6,424)",
+    "url": "https://github.com/ModelEngine-Group/nexent",
+    "reported_date": "2026-12-19"
+  },
+  "b7135e2ea872bc9d6f737216f7cd3284": {
+    "title": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+    "url": "https://huggingface.co/papers/2612.23279",
+    "reported_date": "2026-12-19"
+  },
+  "83fe8fa85dfd9fea0ffb8e5f927cb04b": {
+    "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+    "url": "https://huggingface.co/papers/2612.28817",
+    "reported_date": "2026-12-19"
+  },
+  "f39c09e56056c9d5b35d59a70dbdedff": {
+    "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+    "url": "https://huggingface.co/papers/2612.29160",
+    "reported_date": "2026-12-19"
+  },
+  "40921af8890fae2c43c77df696804ad8": {
+    "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+    "url": "https://huggingface.co/papers/2612.29005",
+    "reported_date": "2026-12-19"
   }
 }
