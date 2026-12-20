@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-19"
+    "reported_date": "2026-12-20"
   },
   "434978f9bea06ffdf5ede3a897495410": {
     "title": "langchain-ai/open-swe (⭐️ 11,289)",
@@ -19,70 +19,10 @@
     "url": "https://github.com/googleapis/mcp-toolbox",
     "reported_date": "2026-12-16"
   },
-  "e82185884dbe2f2d43d8ccfb51e53bbf": {
-    "title": "Quoting Lawrence Lessig",
-    "url": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
-    "reported_date": "2026-12-05"
-  },
-  "d1cbcce3339fe15df9de2a906d5d38c9": {
-    "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-    "url": "https://simonwillison.net/2026/Dec/4/talk-python/",
-    "reported_date": "2026-12-05"
-  },
-  "b6749a46eb2f0661dadef1e95a23e81c": {
-    "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-    "url": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
-    "reported_date": "2026-12-05"
-  },
-  "fc945b33f17ebed9ac3aeb967d9e1035": {
-    "title": "Expanding AI access for California’s public servants",
-    "url": "https://openai.com/index/expanding-ai-access-california-government",
-    "reported_date": "2026-12-05"
-  },
-  "e408ae956b01cb0ddcfbff49b6c7009f": {
-    "title": "unslothai/unsloth (⭐️ 80,927)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-05"
-  },
-  "212712b5304b0b376543dc8c5314a4b8": {
-    "title": "AstrBotDevs/AstrBot (⭐️ 47,964)",
-    "url": "https://github.com/AstrBotDevs/AstrBot",
-    "reported_date": "2026-12-05"
-  },
-  "de8637bb608e862194f44be4e9721127": {
-    "title": "0xPlaygrounds/rig (⭐️ 9,388)",
-    "url": "https://github.com/0xPlaygrounds/rig",
-    "reported_date": "2026-12-05"
-  },
   "8d5d725bad37998de93c7df97a5db4d5": {
     "title": "BitterSecurity/Decepticon (⭐️ 18,254)",
     "url": "https://github.com/BitterSecurity/Decepticon",
     "reported_date": "2026-12-17"
-  },
-  "e9242e6580f981370d2082acd54be668": {
-    "title": "azorng/goose.nvim (⭐️ 317)",
-    "url": "https://github.com/azorng/goose.nvim",
-    "reported_date": "2026-12-05"
-  },
-  "deee191c846fb7c2a002daf5c823422e": {
-    "title": "Agentic Geometric Perception",
-    "url": "https://huggingface.co/papers/2612.06322",
-    "reported_date": "2026-12-05"
-  },
-  "f070515e8c325853546a5c227259b0aa": {
-    "title": "From Visual Questions to Execution: Learning Embodied Agents via Evidence-Grounded Agentic Post-Training",
-    "url": "https://huggingface.co/papers/2612.05163",
-    "reported_date": "2026-12-05"
-  },
-  "1211fe90e0c1f32c6ab6f7cf523b16b5": {
-    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
-    "url": "https://huggingface.co/papers/2612.05524",
-    "reported_date": "2026-12-05"
-  },
-  "67b359b450b060aa0a014f13aca277d5": {
-    "title": "Signals, Not Verdicts: Stateful Runtime Protection for Tool-Using Agents",
-    "url": "https://huggingface.co/papers/2612.06137",
-    "reported_date": "2026-12-05"
   },
   "7b40da363a6272f587d26d7d3c7765bb": {
     "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
@@ -110,9 +50,9 @@
     "reported_date": "2026-12-06"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
-    "title": "headroomlabs-ai/headroom (⭐️ 81,586)",
+    "title": "headroomlabs-ai/headroom (⭐️ 82,343)",
     "url": "https://github.com/headroomlabs-ai/headroom",
-    "reported_date": "2026-12-06"
+    "reported_date": "2026-12-20"
   },
   "f4a6084f969b3051d5e76bafb7125dba": {
     "title": "unslothai/unsloth (⭐️ 81,350)",
@@ -900,9 +840,9 @@
     "reported_date": "2026-12-19"
   },
   "fd50c71747611aefbb9ec289502b2d43": {
-    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,820)",
+    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,831)",
     "url": "https://github.com/zeroclaw-labs/zeroclaw",
-    "reported_date": "2026-12-19"
+    "reported_date": "2026-12-20"
   },
   "a5cf418348849c2e51f4322f3c5e87ca": {
     "title": "MemTensor/MemOS (⭐️ 12,671)",
@@ -933,5 +873,60 @@
     "title": "Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
     "url": "https://huggingface.co/papers/2612.29005",
     "reported_date": "2026-12-19"
+  },
+  "419d2b2de3cd80201bb62416ceb72d07": {
+    "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+    "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+    "reported_date": "2026-12-20"
+  },
+  "392eb5c7bada2489b0cd16fd4743397d": {
+    "title": "Quoting Maciej Cegłowski",
+    "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
+    "reported_date": "2026-12-20"
+  },
+  "e67929e39e3eb0407d71716c766dd28d": {
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "reported_date": "2026-12-20"
+  },
+  "720091a440336602cbae64219835efde": {
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "reported_date": "2026-12-20"
+  },
+  "013c0d694ed7d907b0ae28bcb90380c7": {
+    "title": "unslothai/unsloth (⭐️ 84,730)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-20"
+  },
+  "5f3d863e037bf5553c9fa98b894b37c6": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 48,605)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-12-20"
+  },
+  "142d7a2f05f1ed228362118704cff46a": {
+    "title": "khoj-ai/khoj (⭐️ 38,499)",
+    "url": "https://github.com/khoj-ai/khoj",
+    "reported_date": "2026-12-20"
+  },
+  "1f7abb614c46858ddaf333f7eb8ac8f9": {
+    "title": "FEAL: The First Exam for Agentic Laboratories",
+    "url": "https://huggingface.co/papers/2612.25628",
+    "reported_date": "2026-12-20"
+  },
+  "2dd1e48783c1a3e386344f94a11d06f5": {
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "url": "https://huggingface.co/papers/2612.29238",
+    "reported_date": "2026-12-20"
+  },
+  "3fc5fe5abf64e934b671cec1d461e7f3": {
+    "title": "PEAR-Go: Learning to Use Robots Efficiently",
+    "url": "https://huggingface.co/papers/2612.29072",
+    "reported_date": "2026-12-20"
+  },
+  "025c77bd93cf0b772ad3e1a000945bc5": {
+    "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
+    "url": "https://huggingface.co/papers/2612.29132",
+    "reported_date": "2026-12-20"
   }
 }
