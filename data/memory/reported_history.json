@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-20"
+    "reported_date": "2026-12-21"
   },
   "434978f9bea06ffdf5ede3a897495410": {
     "title": "langchain-ai/open-swe (⭐️ 11,289)",
@@ -24,70 +24,10 @@
     "url": "https://github.com/BitterSecurity/Decepticon",
     "reported_date": "2026-12-17"
   },
-  "7b40da363a6272f587d26d7d3c7765bb": {
-    "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-    "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
-    "reported_date": "2026-12-06"
-  },
-  "83ce940d160ec41ce7d1116e46a196ab": {
-    "title": "datasette-llm 0.2a0",
-    "url": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
-    "reported_date": "2026-12-06"
-  },
-  "132da853da723aaa4a6a3ea60261bc03": {
-    "title": "Quoting Joint statement from OpenAI and Anthropic",
-    "url": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-    "reported_date": "2026-12-06"
-  },
-  "ce486afe7b04d8271d8d8710a08c744f": {
-    "title": "Sierra completes 3 months of work in 2 days with Codex",
-    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-    "reported_date": "2026-12-06"
-  },
-  "576b49f916e9bad878d2f1efc232c51e": {
-    "title": "langgenius/dify (⭐️ 162,494)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-06"
-  },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
     "title": "headroomlabs-ai/headroom (⭐️ 82,343)",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "reported_date": "2026-12-20"
-  },
-  "f4a6084f969b3051d5e76bafb7125dba": {
-    "title": "unslothai/unsloth (⭐️ 81,350)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-06"
-  },
-  "058d0490faa0eedeb06709a57be95609": {
-    "title": "AstrBotDevs/AstrBot (⭐️ 48,007)",
-    "url": "https://github.com/AstrBotDevs/AstrBot",
-    "reported_date": "2026-12-06"
-  },
-  "4ef64edcdacd48789ddba89223376479": {
-    "title": "agentscope-ai/agentscope-java (⭐️ 6,585)",
-    "url": "https://github.com/agentscope-ai/agentscope-java",
-    "reported_date": "2026-12-06"
-  },
-  "56c29c5701592eb5fe22a49b6e3d945f": {
-    "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
-    "url": "https://huggingface.co/papers/2612.06310",
-    "reported_date": "2026-12-06"
-  },
-  "ccdb879bbbc35d8bc42e31915f9fd7ea": {
-    "title": "CodingDINO: Learning to Represent What We See as Code with Agentic Reinforcement Learning",
-    "url": "https://huggingface.co/papers/2611.40817",
-    "reported_date": "2026-12-06"
-  },
-  "09fdb61195a5d71f73c7b00355966870": {
-    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
-    "url": "https://huggingface.co/papers/2612.05986",
-    "reported_date": "2026-12-06"
-  },
-  "16fb2e1f21f38a53948951326b5fe13a": {
-    "title": "Compatible Multimodal Continual Learning Across Model Upgrades",
-    "url": "https://huggingface.co/papers/2612.05233",
-    "reported_date": "2026-12-06"
   },
   "873e1fde40955c2e409a97b61bb0a412": {
     "title": "LLM UI Smells & How to Avoid Them",
@@ -862,7 +802,7 @@
   "83fe8fa85dfd9fea0ffb8e5f927cb04b": {
     "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
     "url": "https://huggingface.co/papers/2612.28817",
-    "reported_date": "2026-12-19"
+    "reported_date": "2026-12-21"
   },
   "f39c09e56056c9d5b35d59a70dbdedff": {
     "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
@@ -928,5 +868,65 @@
     "title": "Recurva: Explicit Recursive Self-Improvement via Nested Loops",
     "url": "https://huggingface.co/papers/2612.29132",
     "reported_date": "2026-12-20"
+  },
+  "7c4f5dba256d24efd049c32c06565adf": {
+    "title": "The <datasette-lite> Web Component (Datasette Advent Day 20)",
+    "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+    "reported_date": "2026-12-21"
+  },
+  "4c6dbf15c91b1a995bc70b78360478b4": {
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "reported_date": "2026-12-21"
+  },
+  "ca2ac18aa15f6ad938f55798c88421c2": {
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "reported_date": "2026-12-21"
+  },
+  "a12493e8215a6968f2d957b0064ec2fc": {
+    "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+    "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+    "reported_date": "2026-12-21"
+  },
+  "c78dabcb113410796c56aba6fcdc1925": {
+    "title": "langgenius/dify (⭐️ 163,431)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-21"
+  },
+  "7dd77b4a7c7735e58ed552a2f7c012bf": {
+    "title": "unslothai/unsloth (⭐️ 84,828)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-21"
+  },
+  "b4ca45a2a556141cce5799f677e98aa1": {
+    "title": "dataelement/bisheng (⭐️ 12,663)",
+    "url": "https://github.com/dataelement/bisheng",
+    "reported_date": "2026-12-21"
+  },
+  "0a3028bfe49ab03e06ee318f6a8358ef": {
+    "title": "apache/hertzbeat (⭐️ 7,505)",
+    "url": "https://github.com/apache/hertzbeat",
+    "reported_date": "2026-12-21"
+  },
+  "def9b774522f49c828014b7537bb4761": {
+    "title": "synthetic-sciences/openscience (⭐️ 4,501)",
+    "url": "https://github.com/synthetic-sciences/openscience",
+    "reported_date": "2026-12-21"
+  },
+  "8108aee802344e3f72a33e3f216a236e": {
+    "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+    "url": "https://huggingface.co/papers/2612.29408",
+    "reported_date": "2026-12-21"
+  },
+  "efefdcf7084a628fd2665423a679424d": {
+    "title": "Recursive Task Evolution: Learner-Guided Task Construction for Terminal Agents",
+    "url": "https://huggingface.co/papers/2612.10994",
+    "reported_date": "2026-12-21"
+  },
+  "87dd12b16d0e9b69aadca5cc89ba6ca5": {
+    "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+    "url": "https://huggingface.co/papers/2612.29130",
+    "reported_date": "2026-12-21"
   }
 }
