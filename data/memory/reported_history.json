@@ -2,12 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-21"
-  },
-  "434978f9bea06ffdf5ede3a897495410": {
-    "title": "langchain-ai/open-swe (⭐️ 11,289)",
-    "url": "https://github.com/langchain-ai/open-swe",
-    "reported_date": "2026-12-07"
+    "reported_date": "2026-12-22"
   },
   "8c0cde96c2b20eaadd590d8693c27b34": {
     "title": "CopilotKit/CopilotKit (⭐️ 39,189)",
@@ -25,69 +20,9 @@
     "reported_date": "2026-12-17"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
-    "title": "headroomlabs-ai/headroom (⭐️ 82,343)",
+    "title": "headroomlabs-ai/headroom (⭐️ 82,443)",
     "url": "https://github.com/headroomlabs-ai/headroom",
-    "reported_date": "2026-12-20"
-  },
-  "873e1fde40955c2e409a97b61bb0a412": {
-    "title": "LLM UI Smells & How to Avoid Them",
-    "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-    "reported_date": "2026-12-07"
-  },
-  "abd94f183ec23ea269817ec4092bb4cf": {
-    "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-    "url": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
-    "reported_date": "2026-12-07"
-  },
-  "48e0cb3ad85561a32fb16040986404b0": {
-    "title": "Introducing mid-conversation instructions in the Gemini API",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-    "reported_date": "2026-12-07"
-  },
-  "444052e2f49662badbbd4fa2feb70822": {
-    "title": "The latest AI news we announced in November 2026",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
-    "reported_date": "2026-12-07"
-  },
-  "d825e63e3c35c4d8abd24c14cfd333db": {
-    "title": "langgenius/dify (⭐️ 162,557)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-07"
-  },
-  "359afb5daedf01bf5e299fc9827232a0": {
-    "title": "bytedance/deer-flow (⭐️ 86,207)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-12-07"
-  },
-  "dc60d4e8c9809d066a35543635ab37c8": {
-    "title": "unslothai/unsloth (⭐️ 81,830)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-07"
-  },
-  "ad56787acd06979c8f1d61a2d0d9e00f": {
-    "title": "google/adk-js (⭐️ 1,517)",
-    "url": "https://github.com/google/adk-js",
-    "reported_date": "2026-12-07"
-  },
-  "39fcb448fc90f401272e90ce116d66d7": {
-    "title": "ORGWorld: Benchmarking AI Agents as Collaborative Coworkers in Realistic Company Environments",
-    "url": "https://huggingface.co/papers/2612.04464",
-    "reported_date": "2026-12-07"
-  },
-  "4b2d6212448c6197ab3445c73d213ffa": {
-    "title": "CodeV: Taming Video Generation via Agentic Coding",
-    "url": "https://huggingface.co/papers/2612.07890",
-    "reported_date": "2026-12-07"
-  },
-  "4dd3f05e693ca8b1db99b325367e4f67": {
-    "title": "MiniMax Sparse Attention 2: Hardware-Efficient Long-Context Modeling at Frontier Scale",
-    "url": "https://huggingface.co/papers/2612.07395",
-    "reported_date": "2026-12-07"
-  },
-  "3010c39e147bea78801ea92668042da9": {
-    "title": "Copanion: Towards a Trustworthy Autonomous Research Agent",
-    "url": "https://huggingface.co/papers/2612.04936",
-    "reported_date": "2026-12-07"
+    "reported_date": "2026-12-22"
   },
   "1bc3fa49a908926a88b8cd9f15fc6ebd": {
     "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
@@ -928,5 +863,65 @@
     "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
     "url": "https://huggingface.co/papers/2612.29130",
     "reported_date": "2026-12-21"
+  },
+  "4ae089df7b8d545583f26f87a124bce4": {
+    "title": "Quoting Artificial Analysis",
+    "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+    "reported_date": "2026-12-22"
+  },
+  "f3eefbd7ab44ae675f812e73ed9f7737": {
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+    "reported_date": "2026-12-22"
+  },
+  "4db02ee956798d0af809e979cdc08bc4": {
+    "title": "Datasette Files (Datasette Advent Day 21)",
+    "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+    "reported_date": "2026-12-22"
+  },
+  "a0b529cb694cf65a4e9143b309b42ae2": {
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "reported_date": "2026-12-22"
+  },
+  "3eb026fc29baa22e5b221d18d9be2caf": {
+    "title": "langgenius/dify (⭐️ 163,504)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-22"
+  },
+  "4a01aee4ec462b9b7a18cfe6b2aa4bdb": {
+    "title": "unslothai/unsloth (⭐️ 84,912)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-22"
+  },
+  "aa780c90c6b024709a128c203c4bf849": {
+    "title": "CopilotKit/CopilotKit (⭐️ 39,368)",
+    "url": "https://github.com/CopilotKit/CopilotKit",
+    "reported_date": "2026-12-22"
+  },
+  "322c2f99912d80881c5b117e2fbc8a64": {
+    "title": "thesysdev/openui (⭐️ 24,776)",
+    "url": "https://github.com/thesysdev/openui",
+    "reported_date": "2026-12-22"
+  },
+  "24d7cab5b6340a958a520182efd995da": {
+    "title": "Demystifying Thinking With Images",
+    "url": "https://huggingface.co/papers/2612.12272",
+    "reported_date": "2026-12-22"
+  },
+  "aa015b4249d997cef36dff27cb1c3695": {
+    "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+    "url": "https://huggingface.co/papers/2612.31363",
+    "reported_date": "2026-12-22"
+  },
+  "5979178c97dbd63d37e679c0cf9bcf44": {
+    "title": "Can Video Generation Models Really Learn to Reason?",
+    "url": "https://huggingface.co/papers/2612.19990",
+    "reported_date": "2026-12-22"
+  },
+  "6551df4546a07fd2d9b56af040d7f23e": {
+    "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+    "url": "https://huggingface.co/papers/2612.28863",
+    "reported_date": "2026-12-22"
   }
 }

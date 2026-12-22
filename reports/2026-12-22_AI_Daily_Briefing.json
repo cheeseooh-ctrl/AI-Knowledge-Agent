@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Quoting Artificial Analysis",
+      "original_title": "Quoting Artificial Analysis",
+      "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "original_title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "original_title": "Datasette Files (Datasette Advent Day 21)",
+      "url": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Introducing OpenAI Voyager",
+      "original_title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in A",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "langgenius/dify (⭐️ 163,504)",
+      "url": "https://github.com/langgenius/dify",
+      "stars_or_tag": "⭐️ 245256",
+      "description": "[Python] ⭐️ 163,504 stars - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+    },
+    {
+      "name": "unslothai/unsloth (⭐️ 84,912)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 84912",
+      "description": "[Python] ⭐️ 84,912 stars - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "CopilotKit/CopilotKit (⭐️ 39,368)",
+      "url": "https://github.com/CopilotKit/CopilotKit",
+      "stars_or_tag": "⭐️ 49210",
+      "description": "[TypeScript] ⭐️ 39,368 stars - The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol"
+    },
+    {
+      "name": "headroomlabs-ai/headroom (⭐️ 82,443)",
+      "url": "https://github.com/headroomlabs-ai/headroom",
+      "stars_or_tag": "⭐️ 28854",
+      "description": "[Python] ⭐️ 82,443 stars - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server."
+    },
+    {
+      "name": "thesysdev/openui (⭐️ 24,776)",
+      "url": "https://github.com/thesysdev/openui",
+      "stars_or_tag": "⭐️ 24776",
+      "description": "[TypeScript] ⭐️ 24,776 stars - The Open Standard for Generative UI"
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "Demystifying Thinking With Images",
+      "original_title": "Demystifying Thinking With Images",
+      "url": "https://huggingface.co/papers/2612.12272",
+      "takeaway": "论文摘要: Thinking With Images (TWI) -- grounding a region, focusing on it through a cropped view, and referring to that view in subsequent reasoning -- is now a standard component of multimodal intelligence. With supervised fine-tuning (SFT) and reinforcem... (HF Upvotes: 142)"
+    },
+    {
+      "title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "original_title": "Delta3R: Delta Memory for Streaming 3D Reconstruction",
+      "url": "https://huggingface.co/papers/2612.31363",
+      "takeaway": "论文摘要: Streaming 3D reconstruction recovers camera poses and scene geometry online from video streams. Its central challenge is to preserve long- and short-range geometric evidence with bounded memory and per-frame computation, while limiting error accum... (HF Upvotes: 82)"
+    },
+    {
+      "title": "Can Video Generation Models Really Learn to Reason?",
+      "original_title": "Can Video Generation Models Really Learn to Reason?",
+      "url": "https://huggingface.co/papers/2612.19990",
+      "takeaway": "论文摘要: Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason thr... (HF Upvotes: 61)"
+    },
+    {
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "original_title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "url": "https://huggingface.co/papers/2612.28863",
+      "takeaway": "论文摘要: Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference environment mismatch that hides whether models can genuinely adapt to heterog... (HF Upvotes: 45)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 5
+  }
+}
