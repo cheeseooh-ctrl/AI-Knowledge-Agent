@@ -2,12 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-22"
-  },
-  "8c0cde96c2b20eaadd590d8693c27b34": {
-    "title": "CopilotKit/CopilotKit (⭐️ 39,189)",
-    "url": "https://github.com/CopilotKit/CopilotKit",
-    "reported_date": "2026-12-08"
+    "reported_date": "2026-12-23"
   },
   "8995a4ac442504ddae317a3bedf14371": {
     "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
@@ -15,74 +10,14 @@
     "reported_date": "2026-12-16"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 18,254)",
+    "title": "BitterSecurity/Decepticon (⭐️ 22,773)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-17"
+    "reported_date": "2026-12-23"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
     "title": "headroomlabs-ai/headroom (⭐️ 82,443)",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "reported_date": "2026-12-22"
-  },
-  "1bc3fa49a908926a88b8cd9f15fc6ebd": {
-    "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-    "url": "https://simonwillison.net/2026/Dec/7/llm/",
-    "reported_date": "2026-12-08"
-  },
-  "be4309cf7400507629079d178535bafa": {
-    "title": "A web app for running live transcription through Cohere Transcribe 2",
-    "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-    "reported_date": "2026-12-08"
-  },
-  "932df0625702a6d697868f8228830e67": {
-    "title": "datasette-llm 0.3a0",
-    "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-    "reported_date": "2026-12-08"
-  },
-  "5026ed96d735115e28aa1cb2b2d2b759": {
-    "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-    "reported_date": "2026-12-08"
-  },
-  "601a7865b0f824103343c59a56572e54": {
-    "title": "langgenius/dify (⭐️ 162,632)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-08"
-  },
-  "e343230732f608b44a53ad615fce1e87": {
-    "title": "unslothai/unsloth (⭐️ 82,340)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-08"
-  },
-  "88f08d43a9d6473982433fbca8671560": {
-    "title": "thesysdev/openui (⭐️ 21,135)",
-    "url": "https://github.com/thesysdev/openui",
-    "reported_date": "2026-12-08"
-  },
-  "bce36b03333158c56ad429ff49789367": {
-    "title": "0xPlaygrounds/rig (⭐️ 9,407)",
-    "url": "https://github.com/0xPlaygrounds/rig",
-    "reported_date": "2026-12-08"
-  },
-  "a93b2e2629777869641ae3e59c4bf240": {
-    "title": "Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming",
-    "url": "https://huggingface.co/papers/2612.05429",
-    "reported_date": "2026-12-08"
-  },
-  "c33c7a20779bb1cc60c796eee620404f": {
-    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
-    "url": "https://huggingface.co/papers/2612.11222",
-    "reported_date": "2026-12-08"
-  },
-  "c58665f86348d1ece00daca3cf5c1706": {
-    "title": "Levels of Embodied Intelligence: A Vision and Roadmap toward Self-Evolving Robots",
-    "url": "https://huggingface.co/papers/2612.05701",
-    "reported_date": "2026-12-08"
-  },
-  "9c7b1fedd91cc4d3ab9b72e0745faadb": {
-    "title": "ManyUp: Multi-View Any Feature Upsampling",
-    "url": "https://huggingface.co/papers/2612.10935",
-    "reported_date": "2026-12-08"
   },
   "cfdaf34a7378862c2d32acf00685537a": {
     "title": "datasette 1.0a48",
@@ -923,5 +858,65 @@
     "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
     "url": "https://huggingface.co/papers/2612.28863",
     "reported_date": "2026-12-22"
+  },
+  "ad749cb0e3ccb8c933282bd9b3eab181": {
+    "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+    "url": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+    "reported_date": "2026-12-23"
+  },
+  "f1871a549375f8fdd4675c95f788f7e6": {
+    "title": "datasette-export-database 0.3a3",
+    "url": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+    "reported_date": "2026-12-23"
+  },
+  "6acd8f840ca5630d00e3b14c58818f7f": {
+    "title": "llm-anthropic 0.32",
+    "url": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+    "reported_date": "2026-12-23"
+  },
+  "a82d2bd58745ab6322f66e6b1d3b7113": {
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "reported_date": "2026-12-23"
+  },
+  "c39e826f894a6b50fc53ea531515eb9b": {
+    "title": "langgenius/dify (⭐️ 163,567)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-23"
+  },
+  "462f455b7e0d29af4ef15b644daed535": {
+    "title": "unslothai/unsloth (⭐️ 84,982)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-23"
+  },
+  "24e966d45f2b7665858f53e523a170e0": {
+    "title": "dataelement/bisheng (⭐️ 12,688)",
+    "url": "https://github.com/dataelement/bisheng",
+    "reported_date": "2026-12-23"
+  },
+  "1db6af3af35613158ed38cd08c00a65c": {
+    "title": "Open-Source-Legal/OpenContracts (⭐️ 1,588)",
+    "url": "https://github.com/Open-Source-Legal/OpenContracts",
+    "reported_date": "2026-12-23"
+  },
+  "337a8bc2c45e722a687113a8fd0259f4": {
+    "title": "Hidden Positives: Why Code Retrieval Benchmarks Underestimate Model Quality",
+    "url": "https://huggingface.co/papers/2612.33656",
+    "reported_date": "2026-12-23"
+  },
+  "c136af28d024178c90b5804e5ff30d08": {
+    "title": "MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction",
+    "url": "https://huggingface.co/papers/2612.35593",
+    "reported_date": "2026-12-23"
+  },
+  "602075415035cd8ce8fd16680f5a19fc": {
+    "title": "Do as SIMON Says: Agentic Self-Improving Motion Synthesis for Humanoid Robots",
+    "url": "https://huggingface.co/papers/2612.35514",
+    "reported_date": "2026-12-23"
+  },
+  "c455cd11aa9796324cc984aefc726e02": {
+    "title": "Intellect-4",
+    "url": "https://huggingface.co/papers/2612.35428",
+    "reported_date": "2026-12-23"
   }
 }
