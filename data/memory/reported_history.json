@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-24"
+    "reported_date": "2026-12-25"
   },
   "8995a4ac442504ddae317a3bedf14371": {
     "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
@@ -10,9 +10,9 @@
     "reported_date": "2026-12-16"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 22,773)",
+    "title": "BitterSecurity/Decepticon (⭐️ 23,688)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-23"
+    "reported_date": "2026-12-25"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
     "title": "headroomlabs-ai/headroom (⭐️ 82,443)",
@@ -23,71 +23,6 @@
     "title": "CopilotKit/CopilotKit (⭐️ 39,241)",
     "url": "https://github.com/CopilotKit/CopilotKit",
     "reported_date": "2026-12-11"
-  },
-  "2612ffb92e4845f900428e8f4735c9ba": {
-    "title": "Quoting Claude Model 4",
-    "url": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
-    "reported_date": "2026-12-10"
-  },
-  "b575b3ddbdb1c9a524fd15259af9431d": {
-    "title": "PSF Fundraiser campaign for 2026",
-    "url": "https://simonwillison.net/2026/Dec/10/donate/",
-    "reported_date": "2026-12-10"
-  },
-  "4b48788a3388f9fc65bb4f4fbd2d41a7": {
-    "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-    "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-    "reported_date": "2026-12-10"
-  },
-  "6d3b21393396a4f52c0d1966c8660ba4": {
-    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-    "reported_date": "2026-12-10"
-  },
-  "e0f98a157824c61c1a113e354e09fcc1": {
-    "title": "unslothai/unsloth (⭐️ 83,120)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-10"
-  },
-  "f010105407228c159030bbcfbb7c9b6b": {
-    "title": "thesysdev/openui (⭐️ 22,340)",
-    "url": "https://github.com/thesysdev/openui",
-    "reported_date": "2026-12-10"
-  },
-  "0ca5eb5746c3527916c5ffacbbd5a1e3": {
-    "title": "0xPlaygrounds/rig (⭐️ 9,419)",
-    "url": "https://github.com/0xPlaygrounds/rig",
-    "reported_date": "2026-12-10"
-  },
-  "7f0c975b236354a1836b16f9550ac035": {
-    "title": "google/adk-java (⭐️ 1,797)",
-    "url": "https://github.com/google/adk-java",
-    "reported_date": "2026-12-10"
-  },
-  "1ea931ff7524fd46d6e94b6412d2edc0": {
-    "title": "legeling/PromptHub (⭐️ 1,847)",
-    "url": "https://github.com/legeling/PromptHub",
-    "reported_date": "2026-12-10"
-  },
-  "120ba849aa65f030241d06f4cdb0cba6": {
-    "title": "Coding2Anything",
-    "url": "https://huggingface.co/papers/2612.11844",
-    "reported_date": "2026-12-10"
-  },
-  "9d464993e8d11cc5d6f417caf9073b3c": {
-    "title": "PsyPhys-Bench: Can Vision-Language Models Perceive Psychological and Physiological States from Faces?",
-    "url": "https://huggingface.co/papers/2612.13820",
-    "reported_date": "2026-12-10"
-  },
-  "8eda68d4f562427eaa9564f7b4f6d715": {
-    "title": "CausalViT: A Native Causal Vision Encoder at Million-Token Scale",
-    "url": "https://huggingface.co/papers/2612.11463",
-    "reported_date": "2026-12-10"
-  },
-  "93c851090e41d07f6e8cd3dfecd4a113": {
-    "title": "OpticsLab: Can LLM Agents Run Laboratory Experiments?",
-    "url": "https://huggingface.co/papers/2612.13082",
-    "reported_date": "2026-12-10"
   },
   "ab9405062ce2a77357cc69a3dd764bbc": {
     "title": "Unpatched critical vulnerabilities in orjson",
@@ -590,9 +525,9 @@
     "reported_date": "2026-12-19"
   },
   "fd50c71747611aefbb9ec289502b2d43": {
-    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,898)",
+    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,906)",
     "url": "https://github.com/zeroclaw-labs/zeroclaw",
-    "reported_date": "2026-12-24"
+    "reported_date": "2026-12-25"
   },
   "a5cf418348849c2e51f4322f3c5e87ca": {
     "title": "MemTensor/MemOS (⭐️ 12,671)",
@@ -862,12 +797,12 @@
   "c191f10d898b0496753221c0af06aa58": {
     "title": "Datasette Edit (Datasette Advent Day 23)",
     "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
-    "reported_date": "2026-12-24"
+    "reported_date": "2026-12-25"
   },
   "5e6f442527ecb3eef6dac5405b3bd3c3": {
     "title": "Quoting Boris Cherny",
     "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
-    "reported_date": "2026-12-24"
+    "reported_date": "2026-12-25"
   },
   "447e14a90e9ada7b5d170f13dfe0303d": {
     "title": "A Sonnet for Another Machine",
@@ -918,5 +853,50 @@
     "title": "med-e1: Towards Building Action Infrastructure for Medical Agents by Recursive Self-Improvement",
     "url": "https://huggingface.co/papers/2612.35112",
     "reported_date": "2026-12-24"
+  },
+  "4623d68cbc8c8ea7c71a12b3b99c6ad6": {
+    "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+    "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+    "reported_date": "2026-12-25"
+  },
+  "47e81d698d86aad79d504e2d026891b3": {
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "reported_date": "2026-12-25"
+  },
+  "e9762762c16448ae5d9df04ccebd10fe": {
+    "title": "langgenius/dify (⭐️ 163,691)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-25"
+  },
+  "5f6a2d9f3ccb247ff0aa600277c8a8d6": {
+    "title": "unslothai/unsloth (⭐️ 85,143)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-25"
+  },
+  "4ef64edcdacd48789ddba89223376479": {
+    "title": "agentscope-ai/agentscope-java (⭐️ 6,733)",
+    "url": "https://github.com/agentscope-ai/agentscope-java",
+    "reported_date": "2026-12-25"
+  },
+  "bf3f40b37adcf9432a399b1989f267fa": {
+    "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+    "url": "https://huggingface.co/papers/2612.39766",
+    "reported_date": "2026-12-25"
+  },
+  "c93332aed4340f1c92c82a3acf081ca1": {
+    "title": "Parallelizing Flows for One-Pass Action Generation",
+    "url": "https://huggingface.co/papers/2612.37079",
+    "reported_date": "2026-12-25"
+  },
+  "c22733ca049878d09390c9652b66469c": {
+    "title": "Concentrated Gradients Amplify Forgetting: Dominant-direction Projection for Continual Multimodal Learning",
+    "url": "https://huggingface.co/papers/2612.32044",
+    "reported_date": "2026-12-25"
+  },
+  "ea33dbad7af372d3da0c776096b2eb95": {
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "url": "https://huggingface.co/papers/2612.39353",
+    "reported_date": "2026-12-25"
   }
 }
