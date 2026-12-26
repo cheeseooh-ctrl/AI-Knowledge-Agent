@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "original_title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "original_title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "original_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Animating worlds",
+      "original_title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "langgenius/dify (⭐️ 163,724)",
+      "url": "https://github.com/langgenius/dify",
+      "stars_or_tag": "⭐️ 245586",
+      "description": "[Python] ⭐️ 163,724 stars - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+    },
+    {
+      "name": "unslothai/unsloth (⭐️ 85,250)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 85250",
+      "description": "[Python] ⭐️ 85,250 stars - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "zeroclaw-labs/zeroclaw (⭐️ 33,915)",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "stars_or_tag": "⭐️ 6783",
+      "description": "[Rust] ⭐️ 33,915 stars - Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀"
+    },
+    {
+      "name": "BitterSecurity/Decepticon (⭐️ 24,038)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_or_tag": "⭐️ 6008",
+      "description": "[Python] ⭐️ 24,038 stars - Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "name": "Zafer-Liu/Data-Analysis-Agent (⭐️ 2,691)",
+      "url": "https://github.com/Zafer-Liu/Data-Analysis-Agent",
+      "stars_or_tag": "⭐️ 3363",
+      "description": "[Python] ⭐️ 2,691 stars - Self-hosted AI data analyst and text-to-SQL workspace for Excel, CSV, Parquet, PDF tables, and SQL databases. Turn plain-language questions into verifiable SQL, 41 charts, statistical forecasts, and Word/Excel/PPT reports. Ollama & OpenAI-compatible LLMs. Apache-2.0."
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "original_title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "takeaway": "论文摘要: Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earli... (HF Upvotes: 134)"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "original_title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "takeaway": "论文摘要: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harness... (HF Upvotes: 103)"
+    },
+    {
+      "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "original_title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+      "url": "https://huggingface.co/papers/2612.31967",
+      "takeaway": "论文摘要: Human civilization achieves major breakthroughs in science, engineering, and global commerce not through isolated individuals, but through lasting organizations whose clear roles, shared memory, and operating rules outlive any single member. By co... (HF Upvotes: 79)"
+    },
+    {
+      "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "original_title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+      "url": "https://huggingface.co/papers/2612.32186",
+      "takeaway": "论文摘要: Hybrid language models interleave fixed-size linear recurrence with softmax attention to bound long-context KV-cache memory during serving. Yet evicting historical KV entries while retaining valid recurrent states drives hybrid models into severe ... (HF Upvotes: 72)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 11
+  }
+}

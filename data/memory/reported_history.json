@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-25"
+    "reported_date": "2026-12-26"
   },
   "8995a4ac442504ddae317a3bedf14371": {
     "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
@@ -10,59 +10,14 @@
     "reported_date": "2026-12-16"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 23,688)",
+    "title": "BitterSecurity/Decepticon (⭐️ 24,038)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-25"
+    "reported_date": "2026-12-26"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
     "title": "headroomlabs-ai/headroom (⭐️ 82,443)",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "reported_date": "2026-12-22"
-  },
-  "a679d878025ffc62acbeb55f83b354b9": {
-    "title": "CopilotKit/CopilotKit (⭐️ 39,241)",
-    "url": "https://github.com/CopilotKit/CopilotKit",
-    "reported_date": "2026-12-11"
-  },
-  "ab9405062ce2a77357cc69a3dd764bbc": {
-    "title": "Unpatched critical vulnerabilities in orjson",
-    "url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
-    "reported_date": "2026-12-11"
-  },
-  "8ae20a9f7e370bb3a4e8a866519c4631": {
-    "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
-    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
-    "reported_date": "2026-12-11"
-  },
-  "5ee7111f7fdcbcc1d327d2be624c6fb2": {
-    "title": "sqlite-utils 4.3",
-    "url": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-    "reported_date": "2026-12-11"
-  },
-  "022a91cc3413de8861deba7ae136169b": {
-    "title": "Investing in San Francisco",
-    "url": "https://openai.com/index/investing-in-san-francisco-housing",
-    "reported_date": "2026-12-11"
-  },
-  "9b4e94cedd64266ff1e93b56cbfffffa": {
-    "title": "langgenius/dify (⭐️ 162,854)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-11"
-  },
-  "45da8c746e832b2df2cd9054fb6524fe": {
-    "title": "unslothai/unsloth (⭐️ 83,281)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-11"
-  },
-  "bfd1407f24ddec21dca1d14d089e3581": {
-    "title": "AstrBotDevs/AstrBot (⭐️ 48,295)",
-    "url": "https://github.com/AstrBotDevs/AstrBot",
-    "reported_date": "2026-12-11"
-  },
-  "d2f0511b827a3242cbd99265269bc818": {
-    "title": "0xPlaygrounds/rig (⭐️ 9,427)",
-    "url": "https://github.com/0xPlaygrounds/rig",
-    "reported_date": "2026-12-11"
   },
   "d9aa3cb39088b1150a2cc4c6fb814e1d": {
     "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
@@ -525,9 +480,9 @@
     "reported_date": "2026-12-19"
   },
   "fd50c71747611aefbb9ec289502b2d43": {
-    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,906)",
+    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,915)",
     "url": "https://github.com/zeroclaw-labs/zeroclaw",
-    "reported_date": "2026-12-25"
+    "reported_date": "2026-12-26"
   },
   "a5cf418348849c2e51f4322f3c5e87ca": {
     "title": "MemTensor/MemOS (⭐️ 12,671)",
@@ -812,7 +767,7 @@
   "ed1ec19a965259eef4725f7c3f67eb02": {
     "title": "Animating worlds",
     "url": "https://openai.com/index/animating-worlds",
-    "reported_date": "2026-12-24"
+    "reported_date": "2026-12-26"
   },
   "25f5a6021507e96f33bdb83117407107": {
     "title": "langgenius/dify (⭐️ 163,619)",
@@ -898,5 +853,55 @@
     "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
     "url": "https://huggingface.co/papers/2612.39353",
     "reported_date": "2026-12-25"
+  },
+  "2e2f622646daf1414a63bcf4ccf1a143": {
+    "title": "Quoting Sholto Douglas, Anthropic",
+    "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+    "reported_date": "2026-12-26"
+  },
+  "be312b50228e46c302f93b9b9d157ecc": {
+    "title": "Pelican brass band Christmas carols",
+    "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+    "reported_date": "2026-12-26"
+  },
+  "5a4468ec503a10bf06ef7de9a2f957d1": {
+    "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+    "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+    "reported_date": "2026-12-26"
+  },
+  "5f64da52e908eefc3d738f251cbd9a7e": {
+    "title": "langgenius/dify (⭐️ 163,724)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-26"
+  },
+  "0770395d88db70b3a69c3c19dd920127": {
+    "title": "unslothai/unsloth (⭐️ 85,250)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-26"
+  },
+  "f3a3fdfd0028e1dcdc5f831127d186b0": {
+    "title": "Zafer-Liu/Data-Analysis-Agent (⭐️ 2,691)",
+    "url": "https://github.com/Zafer-Liu/Data-Analysis-Agent",
+    "reported_date": "2026-12-26"
+  },
+  "045abb081f79af267389ff62d23b5f47": {
+    "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+    "url": "https://huggingface.co/papers/2612.41291",
+    "reported_date": "2026-12-26"
+  },
+  "5f3453707441b488d6d37b8ef2308c43": {
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://huggingface.co/papers/2612.41450",
+    "reported_date": "2026-12-26"
+  },
+  "2ec4b45f0de54ff014eeaa01364cab64": {
+    "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+    "url": "https://huggingface.co/papers/2612.31967",
+    "reported_date": "2026-12-26"
+  },
+  "66fe5e06859cb7b413d66833be7ef2c1": {
+    "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
+    "url": "https://huggingface.co/papers/2612.32186",
+    "reported_date": "2026-12-26"
   }
 }
