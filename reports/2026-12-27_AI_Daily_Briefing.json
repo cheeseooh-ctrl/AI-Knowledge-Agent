@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "original_title": "Quoting Sholto Douglas, Anthropic",
+      "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "original_title": "Pelican brass band Christmas carols",
+      "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "original_title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Animating worlds",
+      "original_title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+        "来自权威发布渠道：OpenAI News"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "unslothai/unsloth (⭐️ 85,379)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 85379",
+      "description": "[Python] ⭐️ 85,379 stars - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "AstrBotDevs/AstrBot (⭐️ 48,870)",
+      "url": "https://github.com/AstrBotDevs/AstrBot",
+      "stars_or_tag": "⭐️ 61087",
+      "description": "[Python] ⭐️ 48,870 stars - 在聊天工具中打造你想要的 AI Agent。/ The building blocks for your AI agent in every chat. / AstrBot is an AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature. ✨"
+    },
+    {
+      "name": "0xPlaygrounds/rig (⭐️ 9,559)",
+      "url": "https://github.com/0xPlaygrounds/rig",
+      "stars_or_tag": "⭐️ 9559",
+      "description": "[Rust] ⭐️ 9,559 stars - ⚙️🦀 Build modular and scalable LLM Applications in Rust"
+    },
+    {
+      "name": "BitterSecurity/Decepticon (⭐️ 24,792)",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "stars_or_tag": "⭐️ 6197",
+      "description": "[Python] ⭐️ 24,792 stars - Autonomous Hacking Agent for Red Team"
+    },
+    {
+      "name": "shiwenwen/hope-agent (⭐️ 1,878)",
+      "url": "https://github.com/shiwenwen/hope-agent",
+      "stars_or_tag": "⭐️ 2347",
+      "description": "[Rust] ⭐️ 1,878 stars - 🦭 A cross-device desktop AI agent with memory, autonomous goals, dynamic workflows, and headless deployment | 会记忆、能持续推进目标、会动态编排多 Agent 的跨端桌面 AI 助手，也可服务化常驻 NAS / 云端"
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "original_title": "Omni-Agent: Harnessing Agents for Any Modality",
+      "url": "https://huggingface.co/papers/2612.35524",
+      "takeaway": "论文摘要: The data that people and instruments produce extend far beyond text, images, audio and video: medical volumes, physiological and seismic signals, radar, 3D scans, and their combinations. Native omni-modal models ingest only 15 of the 126 modalitie... (HF Upvotes: 66)"
+    },
+    {
+      "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "original_title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+      "url": "https://huggingface.co/papers/2612.41368",
+      "takeaway": "论文摘要: Reliable execution of long-horizon LLM agents in complex tool-use environments depends decisively on the surrounding agent harness - the scaffold governing prompts, planning, tools, memory, and context engineering. We address this in RSI-Galaxy (E... (HF Upvotes: 34)"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "original_title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "takeaway": "论文摘要: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harness... (HF Upvotes: 181)"
+    },
+    {
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "original_title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "takeaway": "论文摘要: Coding agents can now turn natural language descriptions into playable 3D games. Over many turns of dialogue, users add new requirements and revise or withdraw earlier ones. Testing the latest request can miss a broken feature. Reusing every earli... (HF Upvotes: 158)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 16
+  }
+}

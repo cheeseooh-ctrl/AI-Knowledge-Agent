@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-26"
+    "reported_date": "2026-12-27"
   },
   "8995a4ac442504ddae317a3bedf14371": {
     "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
@@ -10,9 +10,9 @@
     "reported_date": "2026-12-16"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 24,038)",
+    "title": "BitterSecurity/Decepticon (⭐️ 24,792)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-26"
+    "reported_date": "2026-12-27"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
     "title": "headroomlabs-ai/headroom (⭐️ 82,443)",
@@ -38,71 +38,6 @@
     "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
     "url": "https://huggingface.co/papers/2612.17172",
     "reported_date": "2026-12-13"
-  },
-  "ea8f42efbf358e123b3684a7e0006d1c": {
-    "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-    "url": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-    "reported_date": "2026-12-12"
-  },
-  "9b4fd15b15cdeea5e2729aeba838d5ab": {
-    "title": "GPT-6.3 Astra",
-    "url": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
-    "reported_date": "2026-12-12"
-  },
-  "66f28c66d9cd6801bbcd74e79dc7cfd3": {
-    "title": "datasette-graphql 3.2a0",
-    "url": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
-    "reported_date": "2026-12-12"
-  },
-  "05627f604150f42488cc41566aad7974": {
-    "title": "Introducing GPT‑6.3 Astra",
-    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-    "reported_date": "2026-12-12"
-  },
-  "89f1851f236da173c35405653512a1e4": {
-    "title": "langgenius/dify (⭐️ 162,894)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-12"
-  },
-  "fef3ada8e8613a0d21177ef312b45679": {
-    "title": "bytedance/deer-flow (⭐️ 86,387)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-12-12"
-  },
-  "4cd3db8a4ed867e530ab5c4c3fe66f47": {
-    "title": "unslothai/unsloth (⭐️ 83,579)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-12"
-  },
-  "62ac83524e47f812b671e364617f4c27": {
-    "title": "langchain-ai/open-swe (⭐️ 11,307)",
-    "url": "https://github.com/langchain-ai/open-swe",
-    "reported_date": "2026-12-12"
-  },
-  "ce19c570d2a75e0d2db2125e292f6b3f": {
-    "title": "AltimateAI/altimate-code (⭐️ 824)",
-    "url": "https://github.com/AltimateAI/altimate-code",
-    "reported_date": "2026-12-12"
-  },
-  "5d22cd6e96cfd88e43b0e60a54fb5d08": {
-    "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
-    "url": "https://huggingface.co/papers/2612.15631",
-    "reported_date": "2026-12-12"
-  },
-  "9373697d13183d006cd6e4facc5dbb99": {
-    "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-    "url": "https://huggingface.co/papers/2612.15910",
-    "reported_date": "2026-12-12"
-  },
-  "6f5d1bc4f431a6cd22106bc272c423ff": {
-    "title": "Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast",
-    "url": "https://huggingface.co/papers/2612.15464",
-    "reported_date": "2026-12-12"
-  },
-  "5226ec1154180fbd706dec80b5f36c16": {
-    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
-    "url": "https://huggingface.co/papers/2612.16918",
-    "reported_date": "2026-12-12"
   },
   "702311b3503669f229505a55437b5e23": {
     "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
@@ -767,7 +702,7 @@
   "ed1ec19a965259eef4725f7c3f67eb02": {
     "title": "Animating worlds",
     "url": "https://openai.com/index/animating-worlds",
-    "reported_date": "2026-12-26"
+    "reported_date": "2026-12-27"
   },
   "25f5a6021507e96f33bdb83117407107": {
     "title": "langgenius/dify (⭐️ 163,619)",
@@ -857,17 +792,17 @@
   "2e2f622646daf1414a63bcf4ccf1a143": {
     "title": "Quoting Sholto Douglas, Anthropic",
     "url": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
-    "reported_date": "2026-12-26"
+    "reported_date": "2026-12-27"
   },
   "be312b50228e46c302f93b9b9d157ecc": {
     "title": "Pelican brass band Christmas carols",
     "url": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
-    "reported_date": "2026-12-26"
+    "reported_date": "2026-12-27"
   },
   "5a4468ec503a10bf06ef7de9a2f957d1": {
     "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
     "url": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
-    "reported_date": "2026-12-26"
+    "reported_date": "2026-12-27"
   },
   "5f64da52e908eefc3d738f251cbd9a7e": {
     "title": "langgenius/dify (⭐️ 163,724)",
@@ -887,12 +822,12 @@
   "045abb081f79af267389ff62d23b5f47": {
     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
     "url": "https://huggingface.co/papers/2612.41291",
-    "reported_date": "2026-12-26"
+    "reported_date": "2026-12-27"
   },
   "5f3453707441b488d6d37b8ef2308c43": {
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
     "url": "https://huggingface.co/papers/2612.41450",
-    "reported_date": "2026-12-26"
+    "reported_date": "2026-12-27"
   },
   "2ec4b45f0de54ff014eeaa01364cab64": {
     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
@@ -903,5 +838,35 @@
     "title": "ReSink: Why Retaining Recurrent State Breaks Attention Sinks in Hybrid LLM",
     "url": "https://huggingface.co/papers/2612.32186",
     "reported_date": "2026-12-26"
+  },
+  "89a39e0b45953aa77e05143eb90b1138": {
+    "title": "unslothai/unsloth (⭐️ 85,379)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-27"
+  },
+  "33eaf3bfafc790299bddd593a7e58355": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 48,870)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-12-27"
+  },
+  "3f9cfe571399692e45e80becbbb6127c": {
+    "title": "0xPlaygrounds/rig (⭐️ 9,559)",
+    "url": "https://github.com/0xPlaygrounds/rig",
+    "reported_date": "2026-12-27"
+  },
+  "e5f58fe88d8eedce6c5fe222e0f3d707": {
+    "title": "shiwenwen/hope-agent (⭐️ 1,878)",
+    "url": "https://github.com/shiwenwen/hope-agent",
+    "reported_date": "2026-12-27"
+  },
+  "b6aa73292d22d61b08ce7567fffb992a": {
+    "title": "Omni-Agent: Harnessing Agents for Any Modality",
+    "url": "https://huggingface.co/papers/2612.35524",
+    "reported_date": "2026-12-27"
+  },
+  "9bc5a199a3898705c99973b0e37dc18a": {
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "url": "https://huggingface.co/papers/2612.41368",
+    "reported_date": "2026-12-27"
   }
 }
