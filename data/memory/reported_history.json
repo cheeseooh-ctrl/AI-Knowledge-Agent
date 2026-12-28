@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-27"
+    "reported_date": "2026-12-28"
   },
   "8995a4ac442504ddae317a3bedf14371": {
     "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
@@ -10,79 +10,14 @@
     "reported_date": "2026-12-16"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 24,792)",
+    "title": "BitterSecurity/Decepticon (⭐️ 26,530)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-27"
+    "reported_date": "2026-12-28"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
     "title": "headroomlabs-ai/headroom (⭐️ 82,443)",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "reported_date": "2026-12-22"
-  },
-  "d9aa3cb39088b1150a2cc4c6fb814e1d": {
-    "title": "Understanding and Harnessing Latent Knowledge in Large Foundation Models",
-    "url": "https://huggingface.co/papers/2612.17246",
-    "reported_date": "2026-12-13"
-  },
-  "b013e34a5c5d9a660f7785aaddd11954": {
-    "title": "3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications",
-    "url": "https://huggingface.co/papers/2612.17181",
-    "reported_date": "2026-12-13"
-  },
-  "bc89cddcb13d69bbd4fac1750f2e3a42": {
-    "title": "Object Anchor:Scaling Instance-Centric Generative Video Rendering",
-    "url": "https://huggingface.co/papers/2612.14777",
-    "reported_date": "2026-12-13"
-  },
-  "c80534b5eab4d67bfcb8af10a940ff54": {
-    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
-    "url": "https://huggingface.co/papers/2612.17172",
-    "reported_date": "2026-12-13"
-  },
-  "702311b3503669f229505a55437b5e23": {
-    "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-    "url": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
-    "reported_date": "2026-12-13"
-  },
-  "e2534964fa997e7131c34f3c24f4f63e": {
-    "title": "datasette-auth-atproto 0.1",
-    "url": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
-    "reported_date": "2026-12-13"
-  },
-  "88225628d209c68cbca7a672551cca22": {
-    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-    "reported_date": "2026-12-13"
-  },
-  "84264344b8f73ecc0f75a1748761bb47": {
-    "title": "New updates to SynthID Detector",
-    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-    "reported_date": "2026-12-13"
-  },
-  "9903c6206c9f71b0433e453a7485f42d": {
-    "title": "langgenius/dify (⭐️ 162,964)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-13"
-  },
-  "3b8e279a289e93427319fc906a2b306c": {
-    "title": "bytedance/deer-flow (⭐️ 86,404)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-12-13"
-  },
-  "f0b456d30b348c3402dc68dac84ecc8e": {
-    "title": "unslothai/unsloth (⭐️ 83,773)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-13"
-  },
-  "9bd488fb2de448336025a1bb58270b89": {
-    "title": "AstrBotDevs/AstrBot (⭐️ 48,360)",
-    "url": "https://github.com/AstrBotDevs/AstrBot",
-    "reported_date": "2026-12-13"
-  },
-  "6d9afb7f16e150384737a8d70f6d29b0": {
-    "title": "looplj/axonhub (⭐️ 5,546)",
-    "url": "https://github.com/looplj/axonhub",
-    "reported_date": "2026-12-13"
   },
   "6651c279abfe76981874d965b91a0a7a": {
     "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
@@ -545,9 +480,9 @@
     "reported_date": "2026-12-21"
   },
   "def9b774522f49c828014b7537bb4761": {
-    "title": "synthetic-sciences/openscience (⭐️ 4,501)",
+    "title": "synthetic-sciences/openscience (⭐️ 4,526)",
     "url": "https://github.com/synthetic-sciences/openscience",
-    "reported_date": "2026-12-21"
+    "reported_date": "2026-12-28"
   },
   "8108aee802344e3f72a33e3f216a236e": {
     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
@@ -702,7 +637,7 @@
   "ed1ec19a965259eef4725f7c3f67eb02": {
     "title": "Animating worlds",
     "url": "https://openai.com/index/animating-worlds",
-    "reported_date": "2026-12-27"
+    "reported_date": "2026-12-28"
   },
   "25f5a6021507e96f33bdb83117407107": {
     "title": "langgenius/dify (⭐️ 163,619)",
@@ -822,12 +757,12 @@
   "045abb081f79af267389ff62d23b5f47": {
     "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
     "url": "https://huggingface.co/papers/2612.41291",
-    "reported_date": "2026-12-27"
+    "reported_date": "2026-12-28"
   },
   "5f3453707441b488d6d37b8ef2308c43": {
     "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
     "url": "https://huggingface.co/papers/2612.41450",
-    "reported_date": "2026-12-27"
+    "reported_date": "2026-12-28"
   },
   "2ec4b45f0de54ff014eeaa01364cab64": {
     "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
@@ -868,5 +803,45 @@
     "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
     "url": "https://huggingface.co/papers/2612.41368",
     "reported_date": "2026-12-27"
+  },
+  "b328b09750009c3bb3e6f6f2d45a2f7c": {
+    "title": "Publishing Git repos with a static site generator",
+    "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+    "reported_date": "2026-12-28"
+  },
+  "7d5fc83fab384e7ba3c9a9db55206b8e": {
+    "title": "Endings and Beginnings",
+    "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+    "reported_date": "2026-12-28"
+  },
+  "c1d74f1a5c2055918798d10368607e37": {
+    "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+    "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+    "reported_date": "2026-12-28"
+  },
+  "66fe0cf472208753c7e30dc7e9cd4b43": {
+    "title": "langgenius/dify (⭐️ 163,852)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-28"
+  },
+  "dc9d3c4d3f7b3644f377e354efdf1955": {
+    "title": "bytedance/deer-flow (⭐️ 86,858)",
+    "url": "https://github.com/bytedance/deer-flow",
+    "reported_date": "2026-12-28"
+  },
+  "eca25ec16d3c14ad889c96a2920c87d1": {
+    "title": "unslothai/unsloth (⭐️ 85,490)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-28"
+  },
+  "91c9b5fd5a496ad45677e777abc61bcf": {
+    "title": "One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction",
+    "url": "https://huggingface.co/papers/2612.41456",
+    "reported_date": "2026-12-28"
+  },
+  "b5fb8c72c87066ba6f14aa7d074da5d4": {
+    "title": "PixRenderer: VAE-Free Streaming Generative Reference Rendering",
+    "url": "https://huggingface.co/papers/2612.41443",
+    "reported_date": "2026-12-28"
   }
 }
