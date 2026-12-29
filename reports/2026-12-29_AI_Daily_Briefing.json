@@ -1,0 +1,128 @@
+{
+  "daily_focus": "【预览演示模式】今日 AI 领域涵盖了学术前沿突破、热门开源智能体项目以及开发者社区深度实测。",
+  "breakthroughs": [
+    {
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "original_title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI Blog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "See how AI Mode, Search Live, Personal Intelligence and Google Flights can help you tackle New Year’",
+        "来自权威发布渠道：Google AI Blog"
+      ]
+    },
+    {
+      "title": "Publishing Git repos with a static site generator",
+      "original_title": "Publishing Git repos with a static site generator",
+      "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "Endings and Beginnings",
+      "original_title": "Endings and Beginnings",
+      "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    },
+    {
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "original_title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "source": "Simon Willison Weblog",
+      "why_it_matters": "权威机构发布的最新技术动态或重大模型升级。",
+      "key_points": [
+        "官方最新发布与进展更新",
+        "来自权威发布渠道：Simon Willison Weblog"
+      ]
+    }
+  ],
+  "open_source_tools": [
+    {
+      "name": "langgenius/dify (⭐️ 163,907)",
+      "url": "https://github.com/langgenius/dify",
+      "stars_or_tag": "⭐️ 245860",
+      "description": "[Python] ⭐️ 163,907 stars - Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack."
+    },
+    {
+      "name": "bytedance/deer-flow (⭐️ 87,273)",
+      "url": "https://github.com/bytedance/deer-flow",
+      "stars_or_tag": "⭐️ 174546",
+      "description": "[Python] ⭐️ 87,273 stars - An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours."
+    },
+    {
+      "name": "unslothai/unsloth (⭐️ 85,654)",
+      "url": "https://github.com/unslothai/unsloth",
+      "stars_or_tag": "⭐️ 85654",
+      "description": "[Python] ⭐️ 85,654 stars - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more."
+    },
+    {
+      "name": "zeroclaw-labs/zeroclaw (⭐️ 33,935)",
+      "url": "https://github.com/zeroclaw-labs/zeroclaw",
+      "stars_or_tag": "⭐️ 6787",
+      "description": "[Rust] ⭐️ 33,935 stars - Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀"
+    },
+    {
+      "name": "ModelEngine-Group/nexent (⭐️ 6,485)",
+      "url": "https://github.com/ModelEngine-Group/nexent",
+      "stars_or_tag": "⭐️ 1945",
+      "description": "[Python] ⭐️ 6,485 stars - Nexent is a zero-code platform for auto-generating production-grade AI agents using Harness Engineering principles — unified tools, skills, memory, and orchestration with built-in constraints, feedback loops, and control planes."
+    }
+  ],
+  "trending_papers": [
+    {
+      "title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "original_title": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+      "url": "https://huggingface.co/papers/2612.41291",
+      "takeaway": "论文摘要: Coding agents now build playable 3D games over many turns of dialogue, where users add new requirements and revise or withdraw earlier ones. When a feature disappears, the agent may have followed a request to remove it or broken it while adding so... (HF Upvotes: 242)"
+    },
+    {
+      "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "original_title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+      "url": "https://huggingface.co/papers/2612.41450",
+      "takeaway": "论文摘要: Recursive self-improvement (RSI) rests on a simple loop: an AI system improves itself, and each updated version repeats the process. As agent harnesses increasingly shape how language models use context, tools, and feedback, evolving those harness... (HF Upvotes: 194)"
+    },
+    {
+      "title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "original_title": "Angle-Scheduled Muon: Replacing Implicit Step Decay with an Explicit Schedule",
+      "url": "https://huggingface.co/papers/2612.34357",
+      "takeaway": "论文摘要: Muon orthogonalizes momentum so that the norm of each matrix update is fixed by the learning rate and the matrix shape. However, we observe that weight norms keep growing during training while update norms remain nearly constant, so each update mo... (HF Upvotes: 56)"
+    },
+    {
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "original_title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "url": "https://huggingface.co/papers/2612.37610",
+      "takeaway": "论文摘要: When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, whi... (HF Upvotes: 30)"
+    }
+  ],
+  "hot_discussions": [
+    {
+      "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+      "url": "https://github.com/juggler-ai/juggler",
+      "summary": "HN 讨论热度: 280 点赞 / 118 条评论。讨论链接: https://news.ycombinator.com/item?id=48883305"
+    }
+  ],
+  "audit_report": {
+    "overall_score": 88,
+    "rounds": 1,
+    "dimension_scores": {
+      "anti_pr": 90,
+      "evidence_density": 88,
+      "actionability": 88,
+      "critical_balance": 86
+    },
+    "critique_summary": "【单机模拟模式】通过离线路由校验，符合用户画像偏好。",
+    "general_advice": "保持客观严谨。",
+    "user_role": "AI 架构师 / AI 产品经理 (FDE 交付专家)",
+    "suppressed_repeats": 15
+  }
+}
