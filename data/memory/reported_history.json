@@ -2,7 +2,7 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-29"
+    "reported_date": "2026-12-30"
   },
   "8995a4ac442504ddae317a3bedf14371": {
     "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
@@ -10,79 +10,19 @@
     "reported_date": "2026-12-16"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 26,530)",
+    "title": "BitterSecurity/Decepticon (⭐️ 30,864)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-28"
+    "reported_date": "2026-12-30"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
-    "title": "headroomlabs-ai/headroom (⭐️ 82,443)",
+    "title": "headroomlabs-ai/headroom (⭐️ 82,779)",
     "url": "https://github.com/headroomlabs-ai/headroom",
-    "reported_date": "2026-12-22"
+    "reported_date": "2026-12-30"
   },
   "504821bf75f3db4e9680186a77f5ac4c": {
     "title": "Prism-Shadow/penguin-harness (⭐️ 3,918)",
     "url": "https://github.com/Prism-Shadow/penguin-harness",
     "reported_date": "2026-12-16"
-  },
-  "78b1aec0ec6be74d04c79868d674e557": {
-    "title": "Ask HN: How do I stop getting dumber",
-    "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-    "reported_date": "2026-12-15"
-  },
-  "d1dc74c69d7e23793af603b6bd1b23a3": {
-    "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-    "url": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
-    "reported_date": "2026-12-15"
-  },
-  "ee01567e1535656428027a13a44f907d": {
-    "title": "Quoting Sarah Drasner",
-    "url": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
-    "reported_date": "2026-12-15"
-  },
-  "9144e81e13ac7fcf67755ff881e124f2": {
-    "title": "AI use is accelerating. So is the gap between companies.",
-    "url": "https://openai.com/index/enterprise-ai-in-2027",
-    "reported_date": "2026-12-15"
-  },
-  "8616fe423c219ad7d7d20bd62f78b2e7": {
-    "title": "langgenius/dify (⭐️ 163,118)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-15"
-  },
-  "fed9d95a6bab6540fd1d19c77bed9ded": {
-    "title": "unslothai/unsloth (⭐️ 84,185)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-15"
-  },
-  "d597305b7d01b4c7a2bd7ffa2a767b02": {
-    "title": "google/adk-python (⭐️ 22,673)",
-    "url": "https://github.com/google/adk-python",
-    "reported_date": "2026-12-15"
-  },
-  "9e5b57262d3825389fce106e27b139ad": {
-    "title": "0xPlaygrounds/rig (⭐️ 9,466)",
-    "url": "https://github.com/0xPlaygrounds/rig",
-    "reported_date": "2026-12-15"
-  },
-  "628d4ac63d2f73d575959b1462ba5b73": {
-    "title": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
-    "url": "https://huggingface.co/papers/2612.18501",
-    "reported_date": "2026-12-15"
-  },
-  "b7256c59cec12de28b31390ccb530985": {
-    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
-    "url": "https://huggingface.co/papers/2612.19038",
-    "reported_date": "2026-12-15"
-  },
-  "a6cebaf058d95fc4d10684decea8a629": {
-    "title": "OpenOCRv2 Technical Report: Towards the 2.0 Era of Open-Source General OCR Systems",
-    "url": "https://huggingface.co/papers/2612.19433",
-    "reported_date": "2026-12-15"
-  },
-  "ad44a0e754d462d5ad7ced4d115ff760": {
-    "title": "AuxGeoWAM: Auxiliary Geometry Denoising for World Action Models",
-    "url": "https://huggingface.co/papers/2612.21728",
-    "reported_date": "2026-12-15"
   },
   "70ea5a40196ddbfc4bbdf59741037b25": {
     "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
@@ -813,5 +753,60 @@
     "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
     "url": "https://huggingface.co/papers/2612.37610",
     "reported_date": "2026-12-29"
+  },
+  "371adfcdb5b7f6d2ac48a9300f192488": {
+    "title": "Jarvis",
+    "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
+    "reported_date": "2026-12-30"
+  },
+  "bf329355df4fe091b3238e984d62cb91": {
+    "title": "Quoting Amos Wenger",
+    "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+    "reported_date": "2026-12-30"
+  },
+  "5e6bb04222c2f39493f36adad2dd1c1e": {
+    "title": "Datasette video advent calendar retrospective",
+    "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+    "reported_date": "2026-12-30"
+  },
+  "7d14aa0d4e54a60ff14caf5954a8793b": {
+    "title": "60 of our biggest announcements in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+    "reported_date": "2026-12-30"
+  },
+  "3249d760c0f6ef9feca4fc424f6b703f": {
+    "title": "langgenius/dify (⭐️ 163,969)",
+    "url": "https://github.com/langgenius/dify",
+    "reported_date": "2026-12-30"
+  },
+  "7e148e8f4756c648d3370d8101e480fb": {
+    "title": "bytedance/deer-flow (⭐️ 87,577)",
+    "url": "https://github.com/bytedance/deer-flow",
+    "reported_date": "2026-12-30"
+  },
+  "0ba93a5fec4efbfeeca83c8aa8ce4126": {
+    "title": "unslothai/unsloth (⭐️ 85,791)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-30"
+  },
+  "bdf2bd2f01afe608c1d20aae56584c09": {
+    "title": "LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+    "url": "https://huggingface.co/papers/2612.44721",
+    "reported_date": "2026-12-30"
+  },
+  "7172b713d0591194bd23bfeaacd4016e": {
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "url": "https://huggingface.co/papers/2612.45408",
+    "reported_date": "2026-12-30"
+  },
+  "19c09cd84a26554fe1c72cd50c6f1b3b": {
+    "title": "When Agents Can Rewrite Model Weights",
+    "url": "https://huggingface.co/papers/2612.44245",
+    "reported_date": "2026-12-30"
+  },
+  "ac9e3b38ecd4608dd446b500712ddd60": {
+    "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
+    "url": "https://huggingface.co/papers/2612.45409",
+    "reported_date": "2026-12-30"
   }
 }
