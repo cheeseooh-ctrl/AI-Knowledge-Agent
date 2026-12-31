@@ -2,77 +2,17 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-30"
-  },
-  "8995a4ac442504ddae317a3bedf14371": {
-    "title": "googleapis/mcp-toolbox (⭐️ 17,269)",
-    "url": "https://github.com/googleapis/mcp-toolbox",
-    "reported_date": "2026-12-16"
+    "reported_date": "2026-12-31"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 30,864)",
+    "title": "BitterSecurity/Decepticon (⭐️ 32,464)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-30"
+    "reported_date": "2026-12-31"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
-    "title": "headroomlabs-ai/headroom (⭐️ 82,779)",
+    "title": "headroomlabs-ai/headroom (⭐️ 82,836)",
     "url": "https://github.com/headroomlabs-ai/headroom",
-    "reported_date": "2026-12-30"
-  },
-  "504821bf75f3db4e9680186a77f5ac4c": {
-    "title": "Prism-Shadow/penguin-harness (⭐️ 3,918)",
-    "url": "https://github.com/Prism-Shadow/penguin-harness",
-    "reported_date": "2026-12-16"
-  },
-  "70ea5a40196ddbfc4bbdf59741037b25": {
-    "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-    "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-    "reported_date": "2026-12-16"
-  },
-  "522230b14fb972869ef992bbe65bcc3e": {
-    "title": "datasette-agent-sandbox-sprites 0.1a0",
-    "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-    "reported_date": "2026-12-16"
-  },
-  "860705966e2f3adc78a8a2e278d22838": {
-    "title": "datasette 1.0a49",
-    "url": "https://simonwillison.net/2026/Dec/16/datasette/",
-    "reported_date": "2026-12-16"
-  },
-  "e8cf6d982341ecdc1497ebda39845c6a": {
-    "title": "A more helpful creative agent in Google Flow",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
-    "reported_date": "2026-12-16"
-  },
-  "ed331340b59bfec4b055ca3690588228": {
-    "title": "unslothai/unsloth (⭐️ 84,312)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-16"
-  },
-  "4676cd04e1e825097a9238711148e015": {
-    "title": "thesysdev/openui (⭐️ 24,081)",
-    "url": "https://github.com/thesysdev/openui",
-    "reported_date": "2026-12-16"
-  },
-  "7434fe0729f6390748a6e67cde522f22": {
-    "title": "360°-JEPA: Latent Prediction Is All You Need",
-    "url": "https://huggingface.co/papers/2612.22573",
-    "reported_date": "2026-12-16"
-  },
-  "fb5dc594dfc826d89dfd98230e36a232": {
-    "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
-    "url": "https://huggingface.co/papers/2612.22396",
-    "reported_date": "2026-12-16"
-  },
-  "43d565bc9c6bdd24a5d147eec4673873": {
-    "title": "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-    "url": "https://huggingface.co/papers/2612.22951",
-    "reported_date": "2026-12-16"
-  },
-  "f3765728bfc3ebdf3008d0be7766b6e2": {
-    "title": "AV-DuplexBench: Benchmarking Interaction Dynamics in Full-Duplex Audio-Visual Dialogue",
-    "url": "https://huggingface.co/papers/2612.11004",
-    "reported_date": "2026-12-16"
+    "reported_date": "2026-12-31"
   },
   "e34ad4dfe80a38d9ce906f785fbd1d82": {
     "title": "Datasette Enrichments (Datasette Advent Day 16)",
@@ -757,12 +697,12 @@
   "371adfcdb5b7f6d2ac48a9300f192488": {
     "title": "Jarvis",
     "url": "https://simonwillison.net/2026/Dec/30/jarvis/",
-    "reported_date": "2026-12-30"
+    "reported_date": "2026-12-31"
   },
   "bf329355df4fe091b3238e984d62cb91": {
     "title": "Quoting Amos Wenger",
     "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-    "reported_date": "2026-12-30"
+    "reported_date": "2026-12-31"
   },
   "5e6bb04222c2f39493f36adad2dd1c1e": {
     "title": "Datasette video advent calendar retrospective",
@@ -808,5 +748,50 @@
     "title": "YiMu: Direct Your Avatar in Real Time with Versatile Control",
     "url": "https://huggingface.co/papers/2612.45409",
     "reported_date": "2026-12-30"
+  },
+  "4e9d62124bdab0bc8fe20516b1bcf027": {
+    "title": "Quoting Helen Toner",
+    "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+    "reported_date": "2026-12-31"
+  },
+  "863110e9fd5ece4f7ade3121dd9c83b5": {
+    "title": "The latest AI news we announced in December 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+    "reported_date": "2026-12-31"
+  },
+  "8c4a6cf718acee14ea1ec13b399b0ee7": {
+    "title": "unslothai/unsloth (⭐️ 86,092)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2026-12-31"
+  },
+  "aab5c0815f2fb5beddc87168ccf25dda": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 49,029)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2026-12-31"
+  },
+  "3e8cbc608775ef1248e1a7213850fdc2": {
+    "title": "tuya/TuyaOpen (⭐️ 2,006)",
+    "url": "https://github.com/tuya/TuyaOpen",
+    "reported_date": "2026-12-31"
+  },
+  "7819d68f52d98401a459b4428b078004": {
+    "title": "HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+    "url": "https://huggingface.co/papers/2612.43893",
+    "reported_date": "2026-12-31"
+  },
+  "0bd169c5b0d0afa7f0b3e55ae04dbaa0": {
+    "title": "Omni Agents' Last Exam",
+    "url": "https://huggingface.co/papers/2612.48994",
+    "reported_date": "2026-12-31"
+  },
+  "656e1ae2843b9c3fa90bb938f211309e": {
+    "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+    "url": "https://huggingface.co/papers/2612.47164",
+    "reported_date": "2026-12-31"
+  },
+  "22809075b1b49dccc4e07275b318b5ac": {
+    "title": "Learning the dynamics of clinical trajectories during hospitalization",
+    "url": "https://huggingface.co/papers/2612.47620",
+    "reported_date": "2026-12-31"
   }
 }
