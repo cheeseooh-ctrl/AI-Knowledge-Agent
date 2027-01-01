@@ -2,77 +2,17 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2026-12-31"
+    "reported_date": "2027-01-01"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 32,464)",
+    "title": "BitterSecurity/Decepticon (⭐️ 33,376)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2026-12-31"
+    "reported_date": "2027-01-01"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
     "title": "headroomlabs-ai/headroom (⭐️ 82,836)",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "reported_date": "2026-12-31"
-  },
-  "e34ad4dfe80a38d9ce906f785fbd1d82": {
-    "title": "Datasette Enrichments (Datasette Advent Day 16)",
-    "url": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-    "reported_date": "2026-12-17"
-  },
-  "7fede730ad8c50b5e21660d4db9d6e7e": {
-    "title": "xkcd 3338: Internet Friends",
-    "url": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-    "reported_date": "2026-12-17"
-  },
-  "eb385997e2890ea31c87657ca06dd90d": {
-    "title": "How Deutsche Telekom turns conversation into connection",
-    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-    "reported_date": "2026-12-17"
-  },
-  "090e12e11a55a113891f280ac0738092": {
-    "title": "How Brex is testing Daybreak to speed up security reviews",
-    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-    "reported_date": "2026-12-17"
-  },
-  "5e04077678eaade5b9d39cc8605ce7f1": {
-    "title": "langgenius/dify (⭐️ 163,196)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-17"
-  },
-  "3eb425618973b814996a486217eb2dbc": {
-    "title": "bytedance/deer-flow (⭐️ 86,546)",
-    "url": "https://github.com/bytedance/deer-flow",
-    "reported_date": "2026-12-17"
-  },
-  "2c6622853554c981c18c90437fd0fcb5": {
-    "title": "unslothai/unsloth (⭐️ 84,405)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-17"
-  },
-  "7ee4c532479242e6de5c610ca8a6b8aa": {
-    "title": "Agent-Field/agentfield (⭐️ 2,715)",
-    "url": "https://github.com/Agent-Field/agentfield",
-    "reported_date": "2026-12-17"
-  },
-  "f811500b751bd647441bd54ba95b5fba": {
-    "title": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
-    "url": "https://huggingface.co/papers/2612.11568",
-    "reported_date": "2026-12-17"
-  },
-  "40094f59a106281d6549bf18195ce020": {
-    "title": "Embodied-SafeWorld: A Comprehensive Benchmark for Human-Centric Safety in Embodied AI",
-    "url": "https://huggingface.co/papers/2612.21936",
-    "reported_date": "2026-12-17"
-  },
-  "e86d3b909c4212970fb81b85e75abe71": {
-    "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-    "url": "https://huggingface.co/papers/2612.21769",
-    "reported_date": "2026-12-17"
-  },
-  "50dbf400d9beb154a7a97555bde74827": {
-    "title": "Finding scientific opportunities for artificial intelligence",
-    "url": "https://huggingface.co/papers/2612.23625",
-    "reported_date": "2026-12-17"
   },
   "de62383b8f2526aa60610352387b1248": {
     "title": "Quoting Gilad Edelman",
@@ -170,9 +110,9 @@
     "reported_date": "2026-12-19"
   },
   "fd50c71747611aefbb9ec289502b2d43": {
-    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,935)",
+    "title": "zeroclaw-labs/zeroclaw (⭐️ 33,971)",
     "url": "https://github.com/zeroclaw-labs/zeroclaw",
-    "reported_date": "2026-12-29"
+    "reported_date": "2027-01-01"
   },
   "a5cf418348849c2e51f4322f3c5e87ca": {
     "title": "MemTensor/MemOS (⭐️ 12,671)",
@@ -300,9 +240,9 @@
     "reported_date": "2026-12-21"
   },
   "def9b774522f49c828014b7537bb4761": {
-    "title": "synthetic-sciences/openscience (⭐️ 4,526)",
+    "title": "synthetic-sciences/openscience (⭐️ 4,534)",
     "url": "https://github.com/synthetic-sciences/openscience",
-    "reported_date": "2026-12-28"
+    "reported_date": "2027-01-01"
   },
   "8108aee802344e3f72a33e3f216a236e": {
     "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
@@ -457,7 +397,7 @@
   "ed1ec19a965259eef4725f7c3f67eb02": {
     "title": "Animating worlds",
     "url": "https://openai.com/index/animating-worlds",
-    "reported_date": "2026-12-28"
+    "reported_date": "2027-01-01"
   },
   "25f5a6021507e96f33bdb83117407107": {
     "title": "langgenius/dify (⭐️ 163,619)",
@@ -793,5 +733,50 @@
     "title": "Learning the dynamics of clinical trajectories during hospitalization",
     "url": "https://huggingface.co/papers/2612.47620",
     "reported_date": "2026-12-31"
+  },
+  "3883910c8c1d6bdcfa3e55eb2550fb18": {
+    "title": "Quoting Ben Collins",
+    "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+    "reported_date": "2027-01-01"
+  },
+  "68c0d1349228da43fd5fb8193a4aa216": {
+    "title": "unkernel",
+    "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
+    "reported_date": "2027-01-01"
+  },
+  "4f3f395f841d99eadb1600ef991f386b": {
+    "title": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "reported_date": "2027-01-01"
+  },
+  "1d1fc30bbcb6d9c3bc0b65339ccb84d4": {
+    "title": "unslothai/unsloth (⭐️ 86,298)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2027-01-01"
+  },
+  "a31656c829762642b4ee98feb4cd5902": {
+    "title": "TNT-Likely/PanWatch (⭐️ 2,755)",
+    "url": "https://github.com/TNT-Likely/PanWatch",
+    "reported_date": "2027-01-01"
+  },
+  "0cdb06b3bb9e808dc812769e776292c6": {
+    "title": "SkyCUA: Towards Real-Time Computer-Use Agents",
+    "url": "https://huggingface.co/papers/2612.48821",
+    "reported_date": "2027-01-01"
+  },
+  "51e99f816c1e7073b006ca8ab2b7dd9c": {
+    "title": "Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+    "url": "https://huggingface.co/papers/2612.48633",
+    "reported_date": "2027-01-01"
+  },
+  "1f631669e430458951af5186d772fd95": {
+    "title": "VisualFD-27k: Building 27k-Hour Audio-Visual Full-Duplex Dialogue with Streaming Causal Vision-Speech Rollout",
+    "url": "https://huggingface.co/papers/2612.46430",
+    "reported_date": "2027-01-01"
+  },
+  "ba4a0477c710a32ac998a917f25216ea": {
+    "title": "R-DiT: Recursive Diffusion Transformers",
+    "url": "https://huggingface.co/papers/2612.48479",
+    "reported_date": "2027-01-01"
   }
 }
