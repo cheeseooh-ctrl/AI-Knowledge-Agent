@@ -2,82 +2,17 @@
   "2d4ef5a932a17b06cfc81e7029357c59": {
     "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
     "url": "https://github.com/juggler-ai/juggler",
-    "reported_date": "2027-01-01"
+    "reported_date": "2027-01-02"
   },
   "8d5d725bad37998de93c7df97a5db4d5": {
-    "title": "BitterSecurity/Decepticon (⭐️ 33,376)",
+    "title": "BitterSecurity/Decepticon (⭐️ 34,495)",
     "url": "https://github.com/BitterSecurity/Decepticon",
-    "reported_date": "2027-01-01"
+    "reported_date": "2027-01-02"
   },
   "a45f4005162e17dc8e3b761f2dbcfeb9": {
     "title": "headroomlabs-ai/headroom (⭐️ 82,836)",
     "url": "https://github.com/headroomlabs-ai/headroom",
     "reported_date": "2026-12-31"
-  },
-  "de62383b8f2526aa60610352387b1248": {
-    "title": "Quoting Gilad Edelman",
-    "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
-    "reported_date": "2026-12-18"
-  },
-  "38f7372481823ae4de2e940cf076f808": {
-    "title": "UK mountains in the Grand Canyon",
-    "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
-    "reported_date": "2026-12-18"
-  },
-  "2e1f811d325e55a315a5cb577c2eb061": {
-    "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
-    "url": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
-    "reported_date": "2026-12-18"
-  },
-  "e96b592de1c12f20c209575ebb272c13": {
-    "title": "Global post-election report",
-    "url": "https://openai.com/index/global-post-election-report",
-    "reported_date": "2026-12-18"
-  },
-  "436e19242100abff553c4178acca2dbd": {
-    "title": "langgenius/dify (⭐️ 163,262)",
-    "url": "https://github.com/langgenius/dify",
-    "reported_date": "2026-12-18"
-  },
-  "25280f5f732b2f52069f6aea5b650178": {
-    "title": "unslothai/unsloth (⭐️ 84,522)",
-    "url": "https://github.com/unslothai/unsloth",
-    "reported_date": "2026-12-18"
-  },
-  "60dfdbf3b027812b5e65ddfe0eef26e5": {
-    "title": "Tencent/WeKnora (⭐️ 39,657)",
-    "url": "https://github.com/Tencent/WeKnora",
-    "reported_date": "2026-12-18"
-  },
-  "ce9d3ddbe3dafa230ba8c0cfbfd332c8": {
-    "title": "google/adk-js (⭐️ 1,534)",
-    "url": "https://github.com/google/adk-js",
-    "reported_date": "2026-12-18"
-  },
-  "085a2ebdb2923a090a61053a84f6feda": {
-    "title": "ontogr/agentic-graphrag (⭐️ 209)",
-    "url": "https://github.com/ontogr/agentic-graphrag",
-    "reported_date": "2026-12-18"
-  },
-  "45544e9757a402108ff4a24231fb314b": {
-    "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
-    "url": "https://huggingface.co/papers/2612.25958",
-    "reported_date": "2026-12-18"
-  },
-  "c24bc57d233c8c671ec692b6ccda6919": {
-    "title": "AuraWorld: An Agent Harness for Self-Evolving Code to World",
-    "url": "https://huggingface.co/papers/2612.26709",
-    "reported_date": "2026-12-18"
-  },
-  "79800bc8603038b39a4217345782a6a7": {
-    "title": "BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization",
-    "url": "https://huggingface.co/papers/2611.09218",
-    "reported_date": "2026-12-18"
-  },
-  "7c7730b35d40950f5863bb55dbbc4b0c": {
-    "title": "Harmonizing Past and Present: Streaming Video Understanding via Complementary On-Policy Self-Distillation",
-    "url": "https://huggingface.co/papers/2612.26075",
-    "reported_date": "2026-12-18"
   },
   "af3e1b09a5c060ee0b2076052ad1eded": {
     "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
@@ -397,7 +332,7 @@
   "ed1ec19a965259eef4725f7c3f67eb02": {
     "title": "Animating worlds",
     "url": "https://openai.com/index/animating-worlds",
-    "reported_date": "2027-01-01"
+    "reported_date": "2027-01-02"
   },
   "25f5a6021507e96f33bdb83117407107": {
     "title": "langgenius/dify (⭐️ 163,619)",
@@ -737,12 +672,12 @@
   "3883910c8c1d6bdcfa3e55eb2550fb18": {
     "title": "Quoting Ben Collins",
     "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
-    "reported_date": "2027-01-01"
+    "reported_date": "2027-01-02"
   },
   "68c0d1349228da43fd5fb8193a4aa216": {
     "title": "unkernel",
     "url": "https://simonwillison.net/2026/Dec/31/unkernel/",
-    "reported_date": "2027-01-01"
+    "reported_date": "2027-01-02"
   },
   "4f3f395f841d99eadb1600ef991f386b": {
     "title": "Grok 5 and River-1-Base",
@@ -778,5 +713,50 @@
     "title": "R-DiT: Recursive Diffusion Transformers",
     "url": "https://huggingface.co/papers/2612.48479",
     "reported_date": "2027-01-01"
+  },
+  "f914c06269112a6b6f24f95d2323feb4": {
+    "title": "2026 in LLMs: The year of tools in a loop",
+    "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+    "reported_date": "2027-01-02"
+  },
+  "0c2cbfa95489c37504e34cde2357745b": {
+    "title": "unslothai/unsloth (⭐️ 86,698)",
+    "url": "https://github.com/unslothai/unsloth",
+    "reported_date": "2027-01-02"
+  },
+  "ab086e86317534c9425ee7164d96c8af": {
+    "title": "AstrBotDevs/AstrBot (⭐️ 49,088)",
+    "url": "https://github.com/AstrBotDevs/AstrBot",
+    "reported_date": "2027-01-02"
+  },
+  "bf432e56322685d16a1205e691444d51": {
+    "title": "ThinkInAIXYZ/deepchat (⭐️ 6,474)",
+    "url": "https://github.com/ThinkInAIXYZ/deepchat",
+    "reported_date": "2027-01-02"
+  },
+  "f108066b80f566350de82b84cdf129a3": {
+    "title": "TNT-Likely/PanWatch (⭐️ 2,761)",
+    "url": "https://github.com/TNT-Likely/PanWatch",
+    "reported_date": "2027-01-02"
+  },
+  "508aebcb5ef8bf94f01194dcf07a9268": {
+    "title": "MetaEnv: Learning to Build an Agent-Native World",
+    "url": "https://huggingface.co/papers/2612.39189",
+    "reported_date": "2027-01-02"
+  },
+  "d72395d05416dc486ae06bb3c064357f": {
+    "title": "ReconViaGen-Agent: Enhancing Open-Weight VLMs for Editable Scene Reconstruction",
+    "url": "https://huggingface.co/papers/2612.48539",
+    "reported_date": "2027-01-02"
+  },
+  "62b7f915510f04f55e5bd0642dd33907": {
+    "title": "DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+    "url": "https://huggingface.co/papers/2612.51192",
+    "reported_date": "2027-01-02"
+  },
+  "ad7169662d285257b748b60e99c2a564": {
+    "title": "ABForge: Advancing Experimental Reasoning in LLMs from Verification Targets to Controlled Ablation Design",
+    "url": "https://huggingface.co/papers/2612.49973",
+    "reported_date": "2027-01-02"
   }
 }
